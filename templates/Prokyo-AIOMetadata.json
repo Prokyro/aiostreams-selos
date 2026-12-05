@@ -1,0 +1,179 @@
+{
+  "version": "4.2.3",
+  "exportedAt": "2026-12-05T23:53:00.271Z",
+  "config": {
+    "language": "pt-BR",
+    "includeAdult": true,
+    "searchEnabled": true,
+    "tvdbSeasonType": "default",
+    "usePosterProxy": true,
+    "displayAgeRating": true,
+    "showRateMeButton": false,
+    "anilistWatchTracking": true,
+    "mdblistWatchTracking": true,
+    "posterRatingProvider": "rpdb",
+    "showDisabledCatalogs": false,
+    "hideUnreleasedDigital": true,
+    "hideUnreleasedDigitalSearch": false,
+    "showMetaProviderAttribution": false,
+    "enableRatingPostersForLibrary": true,
+    "catalogSetupComplete": true,
+    "hideWatchedTrakt": true,
+    "hideWatchedMdblist": true,
+    "ageRating": "None",
+    "castCount": 10,
+    "providers": {
+      "anime": "tvdb",
+      "movie": "tmdb",
+      "series": "tvdb",
+      "anime_id_provider": "kitsu",
+      "forceAnimeForDetectedImdb": true
+    },
+    "blurThumbs": false,
+    "showPrefix": false,
+    "artProviders": {
+      "anime": {
+        "poster": "tmdb",
+        "background": "tmdb",
+        "logo": "tmdb"
+      },
+      "movie": {
+        "poster": "tmdb",
+        "background": "tmdb",
+        "logo": "tmdb"
+      },
+      "series": {
+        "poster": "tmdb",
+        "background": "tmdb",
+        "logo": "tmdb"
+      },
+      "englishArtOnly": false
+    },
+    "mal": {
+      "skipRecap": false,
+      "skipFiller": false,
+      "allowEpisodeMarking": true,
+      "useImdbIdForCatalogAndSearch": true
+    },
+    "sfw": false,
+    "tmdb": {
+      "scrapeImdb": false,
+      "forceLatinCastNames": true
+    },
+    "search": {
+      "enabled": true,
+      "providers": {
+        "movie": "lumiere.search",
+        "series": "lumiere.search",
+        "anime_movie": "mal.search.movie",
+        "anime_series": "mal.search.series"
+      },
+      "ai_enabled": false,
+      "searchOrder": [
+        "movie",
+        "series",
+        "gemini.search"
+      ],
+      "engineEnabled": {
+        "tmdb.search": true,
+        "tvdb.search": true,
+        "gemini.search": false,
+        "tvmaze.search": true,
+        "mal.search.movie": false,
+        "mal.search.series": false,
+        "tmdb.people.search": false,
+        "people_search_movie": false,
+        "people_search_series": false,
+        "tvdb.collections.search": false,
+        "kitsu.search.series": false,
+        "kitsu.search.movie": false
+      },
+      "engineRatingPosters": {
+        "movie": true,
+        "series": true,
+        "gemini.search": true,
+        "anime_series": true,
+        "anime_movie": true
+      },
+      "ai_provider": "gemini",
+      "ai_model": "gemini-2.5-flash",
+      "ai_trigger_keyword": "ai"
+    },
+    "apiKeys": {
+      "gemini": "",
+      "tmdb": "",
+      "tvdb": "",
+      "fanart": "",
+      "rpdb": "",
+      "topPoster": "",
+      "mdblist": "",
+      "openrouter": "",
+      "traktTokenId": "",
+      "simklTokenId": "",
+      "anilistTokenId": "",
+      "customDescriptionBlurb": ""
+    },
+    "catalogs": [
+      {
+        "id": "tmdb.trending",
+        "name": "Em Alta no TMDB",
+        "type": "movie",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true,
+        "enableRatingPosters": true,
+        "randomizePerPage": false,
+        "displayType": "movie"
+      },
+      {
+        "id": "tmdb.trending",
+        "name": "Em Alta no TMDB",
+        "type": "series",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true,
+        "enableRatingPosters": true,
+        "randomizePerPage": false,
+        "displayType": "series"
+      },
+      {
+        "id": "anilist.trending",
+        "name": "Animes em Alta no AniList",
+        "type": "anime",
+        "enabled": true,
+        "showInHome": true,
+        "source": "anilist",
+        "displayType": "anime"
+      }
+    ],
+    "timezone": "America/Fortaleza",
+    "managerAccounts": [],
+    "hideUnreleasedShows": true,
+    "recommendations": {
+      "gemini_model": "gemini-3.5-flash-lite"
+    },
+    "malWatchTracking": true,
+    "publicmetadbWatchTracking": true,
+    "customPosterUrlPattern": "",
+    "customLandscapeUrlPattern": "",
+    "customThumbnailUrlPattern": "",
+    "playbackReporting": true,
+    "simklWatchTracking": true,
+    "jellyfinUserName": "",
+    "jellyfinUsers": [],
+    "jellyfinSimilarSource": "simkl",
+    "criticRatings": true,
+    "contentRatingCountry": "BR",
+    "trailerProvider": "addon",
+    "trailerAddonUrl": "https://streailer.elfhosted.com/%7B%22language%22%3A%22pt-BR%22%2C%22playerTarget%22%3A%22internal%22%2C%22externalLink%22%3Afalse%2C%22showRecap%22%3Afalse%2C%22onlyRecaps%22%3Afalse%7D/manifest.json",
+    "collections": [],
+    "lastModified": 1796509646131,
+    "configVersion": 1796509646132,
+    "configHash": "6f5baa8c2fd92667"
+  },
+  "metadata": {
+    "apiKeysExcluded": true,
+    "totalCatalogs": 3,
+    "enabledCatalogs": 3
+  }
+}
