@@ -2,7 +2,7 @@
   "metadata": {
     "id": "prokyo-|-aio-br-2026-12-05.20-34-52-ilbmq6h",
     "name": "Prokyo | AIO BR",
-    "description": "📺 Procurando uma lista IPTV para usar no Xtream integrado ao AIOStreams ou no seu app de IPTV favorito? ⚽ Acompanhe seus jogos e canais favoritos por apenas R$ 12! 🔥 Interessados? Chama no PV do Discord: Prokyo.",
+    "description": "Configuração do AIOStreams voltada ao público brasileiro.",
     "source": "external",
     "author": "Prokyo",
     "version": "1.0.0",
@@ -1663,9 +1663,7 @@
     "remuxDb": {
       "enabled": true
     },
-    "addonLogo": "https://i.imgur.com/38CGfFb.png",
-    "addonBackground": "https://i.imgur.com/kaQx3Ei.png",
-    "addonDescription": "📺 Procurando uma lista IPTV para usar no Xtream integrado ao AIOStreams ou no seu app de IPTV favorito? ⚽ Acompanhe seus jogos e canais favoritos por apenas R$ 12! 🔥 Interessados? Chama no PV do Discord: Prokyo.",
+    "addonDescription": "Configuração do AIOStreams voltada ao público brasileiro.",
     "tmdbApiKey": "<template_placeholder>",
     "tvdbApiKey": "<template_placeholder>"
   }
