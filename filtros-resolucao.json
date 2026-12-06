@@ -1,0 +1,67 @@
+{
+  "quickFilters": [
+    {
+      "name": "4K · 2160p",
+      "query": "/^(?:2160p|4k|uhd|3840x2160|4096x2160)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "QHD · 1440p",
+      "query": "/^(?:1440p|qhd|2560x1440)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "Full HD · 1080p",
+      "query": "/^(?:1080p|fhd|full[ ._-]?hd|1920x1080)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "HD · 720p",
+      "query": "/^(?:720p|1280x720)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "576p",
+      "query": "/^(?:576p|720x576)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "480p",
+      "query": "/^(?:480p|720x480|640x480)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "360p",
+      "query": "/^(?:360p|640x360)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "240p",
+      "query": "/^(?:240p|426x240|320x240)$/",
+      "fields": [
+        "resolution"
+      ]
+    },
+    {
+      "name": "144p",
+      "query": "/^(?:144p|256x144)$/",
+      "fields": [
+        "resolution"
+      ]
+    }
+  ]
+}
