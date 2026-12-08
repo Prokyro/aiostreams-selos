@@ -1251,14 +1251,14 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/debridlink.png?v=4"
     },
     {
-      "label": "Stremio NNTP",
+      "label": "NNTP",
       "match": "^SNNTP$",
       "fields": [
         "rseMatched"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
-      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/stremio-nntp.png?v=4"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/stremio-nntp.png?v=5"
     },
     {
       "label": "NzbDAV",
