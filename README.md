@@ -27,13 +27,13 @@ Quando a mesma versão for classificada como dublada e legendada, a preferência
 
 ## Origem de cada versão
 
-A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 63 regras de origem cobrem a seção **Streams** do mercado e indexadores Torznab/Newznab. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
+A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 64 regras de origem cobrem a seção **Streams** do mercado e indexadores Torznab/Newznab. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
 
 As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
 
 Para retirar a origem do título em um formatter personalizado, remova o bloco `{? · {addon.name}?}` do **Name Template** quando ele estiver presente. O AIOStreams fornece a origem ao selo independentemente do texto do formatter.
 
-O pacote tem 141 selos. Os 18 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/302f93c3908f239f84faf28c94b357bc0583b03d/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
+O pacote tem 142 selos. Os 18 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/302f93c3908f239f84faf28c94b357bc0583b03d/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
 
 ## Ajustar o tamanho na lista de versões
 

@@ -1137,6 +1137,15 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/peerflix.png"
     },
     {
+      "label": "Scrapist",
+      "match": "^Scrapist$",
+      "fields": [
+        "addon"
+      ],
+      "group": "aiostreams-selos-addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/scrapist.png"
+    },
+    {
       "label": "Library",
       "match": "^Library$",
       "fields": [
