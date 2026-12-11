@@ -2,14 +2,12 @@
 
 ## 1.1.0 (2026-12-11)
 
-- Escolha um dos 46 idiomas ao importar. Português (Brasil) continua como padrão e mantém toda a configuração da versão 1.0.0.
-- Nos outros 45 perfis, a ordem é áudio no idioma escolhido, legenda nesse idioma e demais versões. Em cada categoria, as versões em cache vêm primeiro.
-- Os novos perfis usam as faixas, os metadados e as indicações no nome do arquivo. As listas de grupos e os atalhos brasileiros, incluindo o FenixFlix, ficam no PT-BR.
-- Os bônus de áudio, o formato e os canais dos novos perfis acompanham a faixa escolhida. Comentários, audiodescrição e legendas forçadas identificados são desconsiderados.
-- Para ver as siglas, vincule o [Prokyo | Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges).
-
-**English** — Select one of 46 languages during import. Brazilian Portuguese keeps the original profile. Other profiles prioritize your audio language, then subtitles, then other versions. Audio scores, codecs and channels follow matching tracks. Update Cinema Badges for the new language icons.
+- Choose one of 46 languages for audio and subtitles during import. Brazilian Portuguese remains the default and keeps all settings from version 1.0.0.
+- The other 45 profiles prioritize matching audio, then matching subtitles, then all other versions. Cached versions come first within each group.
+- The new profiles identify languages from tracks, metadata and release names. Brazilian release group lists and FenixFlix remain exclusive to the Brazilian Portuguese profile.
+- In the new profiles, audio scores, format badges and channel badges follow the matching audio track. The template skips identified commentary, audio description and forced subtitles when checking for a language match.
+- Link [Prokyo | Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) to see the language icons.
 
 ## 1.0.0 (2026-12-06)
 
-- Versão inicial com prioridade para áudio e legendas em português, classificação por qualidade, bitrate, HDR e áudio, além do formatador personalizado.
+- Initial release with Portuguese audio and subtitle priority, quality ranking based on bitrate, HDR and audio, and a custom stream formatter.
