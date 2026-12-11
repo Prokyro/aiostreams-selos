@@ -21,6 +21,906 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/pt/legendas-pt.png"
     },
     {
+      "label": "Audio · English",
+      "match": "^Dublado EN - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-en.png"
+    },
+    {
+      "label": "Subtitles · English",
+      "match": "^Legendado EN - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-en.png"
+    },
+    {
+      "label": "Audio · Japanese",
+      "match": "^Dublado JA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ja.png"
+    },
+    {
+      "label": "Subtitles · Japanese",
+      "match": "^Legendado JA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ja.png"
+    },
+    {
+      "label": "Audio · Chinese",
+      "match": "^Dublado ZH - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-zh.png"
+    },
+    {
+      "label": "Subtitles · Chinese",
+      "match": "^Legendado ZH - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-zh.png"
+    },
+    {
+      "label": "Audio · Russian",
+      "match": "^Dublado RU - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ru.png"
+    },
+    {
+      "label": "Subtitles · Russian",
+      "match": "^Legendado RU - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ru.png"
+    },
+    {
+      "label": "Audio · Arabic",
+      "match": "^Dublado AR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ar.png"
+    },
+    {
+      "label": "Subtitles · Arabic",
+      "match": "^Legendado AR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ar.png"
+    },
+    {
+      "label": "Audio · Spanish",
+      "match": "^Dublado ES - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-es.png"
+    },
+    {
+      "label": "Subtitles · Spanish",
+      "match": "^Legendado ES - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-es.png"
+    },
+    {
+      "label": "Audio · French",
+      "match": "^Dublado FR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-fr.png"
+    },
+    {
+      "label": "Subtitles · French",
+      "match": "^Legendado FR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-fr.png"
+    },
+    {
+      "label": "Audio · German",
+      "match": "^Dublado DE - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-de.png"
+    },
+    {
+      "label": "Subtitles · German",
+      "match": "^Legendado DE - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-de.png"
+    },
+    {
+      "label": "Audio · Italian",
+      "match": "^Dublado IT - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-it.png"
+    },
+    {
+      "label": "Subtitles · Italian",
+      "match": "^Legendado IT - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-it.png"
+    },
+    {
+      "label": "Audio · Korean",
+      "match": "^Dublado KO - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ko.png"
+    },
+    {
+      "label": "Subtitles · Korean",
+      "match": "^Legendado KO - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ko.png"
+    },
+    {
+      "label": "Audio · Hindi",
+      "match": "^Dublado HI - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-hi.png"
+    },
+    {
+      "label": "Subtitles · Hindi",
+      "match": "^Legendado HI - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-hi.png"
+    },
+    {
+      "label": "Audio · Bengali",
+      "match": "^Dublado BN - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-bn.png"
+    },
+    {
+      "label": "Subtitles · Bengali",
+      "match": "^Legendado BN - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-bn.png"
+    },
+    {
+      "label": "Audio · Punjabi",
+      "match": "^Dublado PA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-pa.png"
+    },
+    {
+      "label": "Subtitles · Punjabi",
+      "match": "^Legendado PA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-pa.png"
+    },
+    {
+      "label": "Audio · Marathi",
+      "match": "^Dublado MR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-mr.png"
+    },
+    {
+      "label": "Subtitles · Marathi",
+      "match": "^Legendado MR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-mr.png"
+    },
+    {
+      "label": "Audio · Gujarati",
+      "match": "^Dublado GU - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-gu.png"
+    },
+    {
+      "label": "Subtitles · Gujarati",
+      "match": "^Legendado GU - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-gu.png"
+    },
+    {
+      "label": "Audio · Tamil",
+      "match": "^Dublado TA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ta.png"
+    },
+    {
+      "label": "Subtitles · Tamil",
+      "match": "^Legendado TA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ta.png"
+    },
+    {
+      "label": "Audio · Telugu",
+      "match": "^Dublado TE - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-te.png"
+    },
+    {
+      "label": "Subtitles · Telugu",
+      "match": "^Legendado TE - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-te.png"
+    },
+    {
+      "label": "Audio · Kannada",
+      "match": "^Dublado KN - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-kn.png"
+    },
+    {
+      "label": "Subtitles · Kannada",
+      "match": "^Legendado KN - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-kn.png"
+    },
+    {
+      "label": "Audio · Malayalam",
+      "match": "^Dublado ML - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ml.png"
+    },
+    {
+      "label": "Subtitles · Malayalam",
+      "match": "^Legendado ML - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ml.png"
+    },
+    {
+      "label": "Audio · Thai",
+      "match": "^Dublado TH - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-th.png"
+    },
+    {
+      "label": "Subtitles · Thai",
+      "match": "^Legendado TH - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-th.png"
+    },
+    {
+      "label": "Audio · Vietnamese",
+      "match": "^Dublado VI - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-vi.png"
+    },
+    {
+      "label": "Subtitles · Vietnamese",
+      "match": "^Legendado VI - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-vi.png"
+    },
+    {
+      "label": "Audio · Indonesian",
+      "match": "^Dublado ID - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-id.png"
+    },
+    {
+      "label": "Subtitles · Indonesian",
+      "match": "^Legendado ID - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-id.png"
+    },
+    {
+      "label": "Audio · Turkish",
+      "match": "^Dublado TR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-tr.png"
+    },
+    {
+      "label": "Subtitles · Turkish",
+      "match": "^Legendado TR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-tr.png"
+    },
+    {
+      "label": "Audio · Hebrew",
+      "match": "^Dublado HE - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-he.png"
+    },
+    {
+      "label": "Subtitles · Hebrew",
+      "match": "^Legendado HE - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-he.png"
+    },
+    {
+      "label": "Audio · Persian",
+      "match": "^Dublado FA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-fa.png"
+    },
+    {
+      "label": "Subtitles · Persian",
+      "match": "^Legendado FA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-fa.png"
+    },
+    {
+      "label": "Audio · Ukrainian",
+      "match": "^Dublado UK - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-uk.png"
+    },
+    {
+      "label": "Subtitles · Ukrainian",
+      "match": "^Legendado UK - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-uk.png"
+    },
+    {
+      "label": "Audio · Greek",
+      "match": "^Dublado EL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-el.png"
+    },
+    {
+      "label": "Subtitles · Greek",
+      "match": "^Legendado EL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-el.png"
+    },
+    {
+      "label": "Audio · Lithuanian",
+      "match": "^Dublado LT - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-lt.png"
+    },
+    {
+      "label": "Subtitles · Lithuanian",
+      "match": "^Legendado LT - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-lt.png"
+    },
+    {
+      "label": "Audio · Latvian",
+      "match": "^Dublado LV - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-lv.png"
+    },
+    {
+      "label": "Subtitles · Latvian",
+      "match": "^Legendado LV - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-lv.png"
+    },
+    {
+      "label": "Audio · Estonian",
+      "match": "^Dublado ET - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-et.png"
+    },
+    {
+      "label": "Subtitles · Estonian",
+      "match": "^Legendado ET - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-et.png"
+    },
+    {
+      "label": "Audio · Polish",
+      "match": "^Dublado PL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-pl.png"
+    },
+    {
+      "label": "Subtitles · Polish",
+      "match": "^Legendado PL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-pl.png"
+    },
+    {
+      "label": "Audio · Czech",
+      "match": "^Dublado CS - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-cs.png"
+    },
+    {
+      "label": "Subtitles · Czech",
+      "match": "^Legendado CS - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-cs.png"
+    },
+    {
+      "label": "Audio · Slovak",
+      "match": "^Dublado SK - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-sk.png"
+    },
+    {
+      "label": "Subtitles · Slovak",
+      "match": "^Legendado SK - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-sk.png"
+    },
+    {
+      "label": "Audio · Hungarian",
+      "match": "^Dublado HU - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-hu.png"
+    },
+    {
+      "label": "Subtitles · Hungarian",
+      "match": "^Legendado HU - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-hu.png"
+    },
+    {
+      "label": "Audio · Romanian",
+      "match": "^Dublado RO - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ro.png"
+    },
+    {
+      "label": "Subtitles · Romanian",
+      "match": "^Legendado RO - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ro.png"
+    },
+    {
+      "label": "Audio · Bulgarian",
+      "match": "^Dublado BG - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-bg.png"
+    },
+    {
+      "label": "Subtitles · Bulgarian",
+      "match": "^Legendado BG - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-bg.png"
+    },
+    {
+      "label": "Audio · Serbian",
+      "match": "^Dublado SR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-sr.png"
+    },
+    {
+      "label": "Subtitles · Serbian",
+      "match": "^Legendado SR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-sr.png"
+    },
+    {
+      "label": "Audio · Croatian",
+      "match": "^Dublado HR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-hr.png"
+    },
+    {
+      "label": "Subtitles · Croatian",
+      "match": "^Legendado HR - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-hr.png"
+    },
+    {
+      "label": "Audio · Slovenian",
+      "match": "^Dublado SL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-sl.png"
+    },
+    {
+      "label": "Subtitles · Slovenian",
+      "match": "^Legendado SL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-sl.png"
+    },
+    {
+      "label": "Audio · Dutch",
+      "match": "^Dublado NL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-nl.png"
+    },
+    {
+      "label": "Subtitles · Dutch",
+      "match": "^Legendado NL - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-nl.png"
+    },
+    {
+      "label": "Audio · Danish",
+      "match": "^Dublado DA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-da.png"
+    },
+    {
+      "label": "Subtitles · Danish",
+      "match": "^Legendado DA - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-da.png"
+    },
+    {
+      "label": "Audio · Finnish",
+      "match": "^Dublado FI - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-fi.png"
+    },
+    {
+      "label": "Subtitles · Finnish",
+      "match": "^Legendado FI - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-fi.png"
+    },
+    {
+      "label": "Audio · Swedish",
+      "match": "^Dublado SV - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-sv.png"
+    },
+    {
+      "label": "Subtitles · Swedish",
+      "match": "^Legendado SV - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-sv.png"
+    },
+    {
+      "label": "Audio · Norwegian",
+      "match": "^Dublado NO - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-no.png"
+    },
+    {
+      "label": "Subtitles · Norwegian",
+      "match": "^Legendado NO - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-no.png"
+    },
+    {
+      "label": "Audio · Malay",
+      "match": "^Dublado MS - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-ms.png"
+    },
+    {
+      "label": "Subtitles · Malay",
+      "match": "^Legendado MS - (?:em|sem) cache$",
+      "fields": [
+        "seMatched"
+      ],
+      "group": "aiostreams-selos-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-ms.png"
+    },
+    {
       "label": "4K Ultra HD",
       "match": "^(2160p|4k)$",
       "fields": [
@@ -497,7 +1397,7 @@
     },
     {
       "label": "Dolby Atmos",
-      "match": "^(?:Faixa PT Atmos|Áudio geral Atmos)$",
+      "match": "^(?:Faixa (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) Atmos|Áudio geral Atmos)$",
       "fields": [
         "rseMatched"
       ],
@@ -507,7 +1407,7 @@
     },
     {
       "label": "DTS:X",
-      "match": "^(?:Faixa PT DTS:X|Áudio geral DTS:X)$",
+      "match": "^(?:Faixa (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) DTS:X|Áudio geral DTS:X)$",
       "fields": [
         "rseMatched"
       ],
@@ -517,7 +1417,7 @@
     },
     {
       "label": "Dolby TrueHD",
-      "match": "^(?:Faixa PT TrueHD|Áudio geral TrueHD)$",
+      "match": "^(?:Faixa (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) TrueHD|Áudio geral TrueHD)$",
       "fields": [
         "rseMatched"
       ],
@@ -527,7 +1427,7 @@
     },
     {
       "label": "DTS-HD Master Audio",
-      "match": "^(?:Faixa PT DTS-HD MA|Áudio geral DTS-HD MA)$",
+      "match": "^(?:Faixa (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) DTS-HD MA|Áudio geral DTS-HD MA)$",
       "fields": [
         "rseMatched"
       ],
@@ -537,7 +1437,7 @@
     },
     {
       "label": "Dolby Digital Plus",
-      "match": "^(?:Faixa PT DD\\+|Áudio geral DD\\+)$",
+      "match": "^(?:Faixa (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) DD\\+|Áudio geral DD\\+)$",
       "fields": [
         "rseMatched"
       ],
@@ -547,7 +1447,7 @@
     },
     {
       "label": "7.1",
-      "match": "^(?:Canais PT 7\\.1|Canais gerais 7\\.1)$",
+      "match": "^(?:Canais (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) 7\\.1|Canais gerais 7\\.1)$",
       "fields": [
         "rseMatched"
       ],
@@ -557,7 +1457,7 @@
     },
     {
       "label": "5.1",
-      "match": "^(?:Canais PT 5\\.1|Canais gerais 5\\.1)$",
+      "match": "^(?:Canais (?:EN|JA|ZH|RU|AR|PT|ES|FR|DE|IT|KO|HI|BN|PA|MR|GU|TA|TE|KN|ML|TH|VI|ID|TR|HE|FA|UK|EL|LT|LV|ET|PL|CS|SK|HU|RO|BG|SR|HR|SL|NL|DA|FI|SV|NO|MS) 5\\.1|Canais gerais 5\\.1)$",
       "fields": [
         "rseMatched"
       ],
