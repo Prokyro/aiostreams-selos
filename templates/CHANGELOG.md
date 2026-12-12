@@ -1,4 +1,9 @@
-# Prokyo | AIO
+# Changelog
+
+## 1.2.0 (2026-12-12)
+
+- The formatter now shows file size, bitrate, seeder count or Usenet age, failovers, MediaInfo source and score in that order. 🌱 0 means zero seeders and 🌱 ? means the count is unknown. Nonzero scores appear in full with ᴘᴛꜱ.
+- Enable **Manter addons já instalados** to keep your installed addons and their related settings. Leave it off to use the addons for your selected language. All 46 language profiles remain available.
 
 ## 1.1.2 (2026-12-12)
 

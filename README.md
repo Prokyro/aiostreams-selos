@@ -25,11 +25,19 @@ Nos novos perfis, a faixa escolhida determina a pontuação de áudio, o formato
 
 [Lista dos 46 idiomas e códigos](tools/languages.json) · [Documentação do AIOStreams](https://aiostreams.org/reference/version-badges/)
 
-## Seeders · 1.1.2
+## Prokyo | AIO · 1.2.0
 
-**English** · AIOStreams torrents display the reported seeder count even when marked as cached. The formatter shows **⇄ 0❦** for zero and **⇄ ?❦** when the count is unavailable. The count comes from the stream data and can change over time.
+**Manter addons já instalados** is off by default. Enable it to keep your installed addons, catalog settings, groups, fetching strategy and other addon-specific settings. Check the service selection separately. Your saved language takes precedence over the initial selection when the wizard has a valid saved choice.
 
-**Português** · Nos 46 perfis, o formatter mostra os seeders em torrents do serviço AIOStreams, com ou sem cache. A contagem informada aparece como **⇄ 15❦**, o zero como **⇄ 0❦** e a ausência de informação como **⇄ ?❦**. O P2P direto continua exibindo a contagem. Os demais serviços de debrid mantêm a contagem apenas quando o cache é falso. Usenet continua mostrando a idade quando disponível.
+Ative **Manter addons já instalados** para preservar os addons, os catálogos, os grupos, a estratégia de busca e as configurações que fazem referência aos addons. Com a opção desativada, o template aplica a lista do idioma escolhido. Revise a seleção de serviços separadamente.
+
+`24.47 GB · 25.9 ᴹᵇᵖˢ · 🌱 150 · ↪ +2 · 🔬 ST · 89050 ᴘᴛꜱ`
+
+## Seeders
+
+**English** · AIOStreams torrents display the reported seeder count even when marked as cached. The formatter shows **🌱 0** for zero and **🌱 ?** when the count is unavailable. The count comes from the stream data and can change over time.
+
+**Português** · Nos 46 perfis, o formatter mostra os seeders em torrents do serviço AIOStreams, com ou sem cache. A contagem informada aparece como **🌱 15**, o zero como **🌱 0** e a ausência de informação como **🌱 ?**. O P2P direto continua exibindo a contagem. Os demais serviços de debrid mantêm a contagem apenas quando o cache é falso. Usenet continua mostrando a idade quando disponível.
 
 ## Prioridade de HDR e Dolby Vision
 
@@ -81,4 +89,4 @@ Com `fonttools` instalado, execute `python make_badges.py --font BarlowSemiConde
 
 ## Manutenção
 
-Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) reproduz a base do template 1.1.0 e do pacote 1.0.2 a partir da versão original em `5607f7f` e da tabela de idiomas. Para incluir o nome, o formatter e os dois selos da publicação atual, aplique em seguida, em um clone limpo, `git diff 498c4f3 HEAD -- badges.json templates/Prokyo-AIO-BR.json | git apply`. Confirme que `git diff -- badges.json templates/Prokyo-AIO-BR.json` fica vazio. A Community lê os JSONs versionados. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.
+Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) reproduz a base do template 1.1.0 e do pacote 1.0.2 a partir da versão original em `5607f7f` e da tabela de idiomas. Para incluir as atualizações posteriores dos dois arquivos da publicação atual, aplique em seguida, em um clone limpo, `git diff 498c4f3 HEAD -- badges.json templates/Prokyo-AIO-BR.json | git apply`. Confirme que `git diff -- badges.json templates/Prokyo-AIO-BR.json` fica vazio. A Community lê os JSONs versionados. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.
