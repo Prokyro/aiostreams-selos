@@ -1,5 +1,10 @@
 # Prokyo | AIO
 
+## 1.1.2 (2026-12-12)
+
+- Torrents served by AIOStreams now show the seeder count even when marked as cached. A reported zero appears as **⇄ 0❦**. If the source supplies no count, the formatter shows **⇄ ?❦**.
+- Direct P2P and other debrid services keep their previous display rules. Usenet results still show age when available. The change applies to all 46 profiles and leaves ranking, filters and badges unchanged.
+
 ## 1.1.1 (2026-12-12)
 
 - The template now appears as **Prokyo | AIO** in the Community and on import. The template ID, sync link, 46 language profiles and ranking rules are unchanged.

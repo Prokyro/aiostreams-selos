@@ -19,11 +19,17 @@ O alto-falante verde indica áudio. O ícone dourado indica legenda. Cada versã
 
 O pacote lê a preferência vencedora em `seMatched`. As faixas, os metadados e os nomes de arquivo disponíveis determinam a classificação. Um selo de idioma pode refletir uma indicação sem confirmação por sondagem. Metadados incorretos ou descartados pelo servidor podem impedir o reconhecimento, inclusive códigos de Punjabi sem título de faixa em algumas versões.
 
-**Português (Brasil)** preserva a configuração 1.0.0, incluindo grupos, FenixFlix, variantes de português e o uso de áudio geral nas versões sem áudio PT. Os 45 perfis novos usam STorz, Comet e Meteor como base, sem as listas de grupos brasileiros. Um marcador genérico como DUAL, MULTI ou DUBLADO sozinho não identifica o idioma.
+**Português (Brasil)** preserva as regras da versão 1.0.0, incluindo grupos, FenixFlix, variantes de português e o uso de áudio geral nas versões sem áudio PT. Os 45 perfis novos usam STorz, Comet e Meteor como base, sem as listas de grupos brasileiros. Um marcador genérico como DUAL, MULTI ou DUBLADO sozinho não identifica o idioma.
 
 Nos novos perfis, a faixa escolhida determina a pontuação de áudio, o formato e os canais. Se apenas o nome do arquivo indicar o idioma, o pacote não atribui àquela faixa o formato de outro áudio. Na presença de várias faixas válidas, a prioridade é Atmos → DTS:X → TrueHD → DTS-HD MA → DD+. Os canais acompanham o formato prioritário. Exemplo com inglês DD+ 5.1 e japonês Atmos 7.1 — ao escolher English aparece EN com DD+ 5.1 e ao escolher Japanese aparece JA com Atmos 7.1.
 
 [Lista dos 46 idiomas e códigos](tools/languages.json) · [Documentação do AIOStreams](https://aiostreams.org/reference/version-badges/)
+
+## Seeders · 1.1.2
+
+**English** · AIOStreams torrents display the reported seeder count even when marked as cached. The formatter shows **⇄ 0❦** for zero and **⇄ ?❦** when the count is unavailable. The count comes from the stream data and can change over time.
+
+**Português** · Nos 46 perfis, o formatter mostra os seeders em torrents do serviço AIOStreams, com ou sem cache. A contagem informada aparece como **⇄ 15❦**, o zero como **⇄ 0❦** e a ausência de informação como **⇄ ?❦**. O P2P direto continua exibindo a contagem. Os demais serviços de debrid mantêm a contagem apenas quando o cache é falso. Usenet continua mostrando a idade quando disponível.
 
 ## Prioridade de HDR e Dolby Vision
 
@@ -75,4 +81,4 @@ Com `fonttools` instalado, execute `python make_badges.py --font BarlowSemiConde
 
 ## Manutenção
 
-Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) reproduz a base do template 1.1.0 e do pacote 1.0.2 a partir da versão original em `5607f7f` e da tabela de idiomas. Para incluir o nome e os dois selos da publicação atual, aplique em seguida, em um clone limpo, `git diff 498c4f3 HEAD -- badges.json templates/Prokyo-AIO-BR.json | git apply`. Confirme que `git diff -- badges.json templates/Prokyo-AIO-BR.json` fica vazio. A Community lê os JSONs versionados. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.
+Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) reproduz a base do template 1.1.0 e do pacote 1.0.2 a partir da versão original em `5607f7f` e da tabela de idiomas. Para incluir o nome, o formatter e os dois selos da publicação atual, aplique em seguida, em um clone limpo, `git diff 498c4f3 HEAD -- badges.json templates/Prokyo-AIO-BR.json | git apply`. Confirme que `git diff -- badges.json templates/Prokyo-AIO-BR.json` fica vazio. A Community lê os JSONs versionados. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.
