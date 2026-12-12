@@ -1,8 +1,13 @@
-# Prokyo | AIO BR
+# Prokyo | AIO
+
+## 1.1.1 (2026-12-12)
+
+- The template now appears as **Prokyo | AIO** in the Community and on import. The template ID, sync link, 46 language profiles and ranking rules are unchanged.
+- [Cinema Badges 1.0.3](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) identifies qBittorrent by service and FenixFlix by addon. Existing users can update the pack without reimporting the template. FenixFlix stays exclusive to the Brazilian Portuguese profile in this template.
 
 ## 1.1.0 (2026-12-11)
 
-- Choose one of 46 languages for audio and subtitles during import. Brazilian Portuguese remains the default and keeps all settings from version 1.0.0.
+- Choose one of 46 languages for audio and subtitles during import. Brazilian Portuguese keeps all settings from version 1.0.0.
 - The other 45 profiles prioritize matching audio, then matching subtitles, then all other versions. Cached versions come first within each group.
 - The new profiles identify languages from tracks, metadata and release names. Brazilian release group lists and FenixFlix remain exclusive to the Brazilian Portuguese profile.
 - In the new profiles, audio scores, format badges and channel badges follow the matching audio track. The template skips identified commentary, audio description and forced subtitles when checking for a language match.

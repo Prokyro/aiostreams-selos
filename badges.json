@@ -1506,6 +1506,15 @@
       "color": "#E9F2FF"
     },
     {
+      "label": "FenixFlix",
+      "match": "^Fenix[ -]?Flix$",
+      "fields": [
+        "addon"
+      ],
+      "group": "aiostreams-selos-addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/fenixflix.png"
+    },
+    {
       "label": "Crawler",
       "match": "^(?:Usenet[ -]?)?Crawler$",
       "fields": [
@@ -2089,6 +2098,16 @@
       ],
       "group": "aiostreams-selos-addon",
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/torznab.svg"
+    },
+    {
+      "label": "qBittorrent",
+      "match": "^qbittorrent$",
+      "fields": [
+        "service"
+      ],
+      "group": "aiostreams-selos-services",
+      "color": "#F0F4F9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/qbittorrent.png"
     },
     {
       "label": "Real-Debrid",

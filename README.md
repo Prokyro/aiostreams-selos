@@ -1,8 +1,8 @@
-# Prokyo | AIO BR + Cinema Badges
+# Prokyo | AIO + Cinema Badges
 
-**Português** · Importe [Prokyo | AIO BR](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio-br) e escolha o idioma. Em **Configurações → Reprodução → Versões → Selos**, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges). Para trocar o idioma, reaplique o template e revise as mudanças antes de salvar. Quem já usa o perfil PT-BR pode manter a configuração atual.
+**Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) e escolha o idioma. Em **Configurações → Reprodução → Versões → Selos**, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges). Para trocar o idioma, reaplique o template e revise as mudanças antes de salvar. Quem já usa o perfil PT-BR pode manter a configuração atual.
 
-**English** · Import [Prokyo | AIO BR](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio-br), select a language and link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**. To switch languages, reapply the template and review the changes before saving. No second language setting is needed in the badge pack.
+**English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio), select a language and link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**. To switch languages, reapply the template and review the changes before saving. No second language setting is needed in the badge pack.
 
 [Template JSON](templates/Prokyo-AIO-BR.json) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
 
@@ -39,13 +39,22 @@ Se um arquivo trouxer `10bit` sem nenhuma tag HDR identificada, o selo 10BIT tam
 
 ## Origem de cada versão
 
-A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 63 regras de origem cobrem a seção **Streams** do mercado e indexadores Torznab/Newznab. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
+A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 64 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e o addon personalizado FenixFlix. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
 
 As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
 
 Para retirar a origem do título em um formatter personalizado, remova o bloco `{? · {addon.name}?}` do **Name Template** quando ele estiver presente. O AIOStreams fornece a origem ao selo independentemente do texto do formatter.
 
-O pacote tem 231 regras de selos. Os 18 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/302f93c3908f239f84faf28c94b357bc0583b03d/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
+O pacote tem 233 regras de selos. Os 19 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/3c17e08fb8c8d28d17bb68ec544897b9c072c5e7/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
+
+### qBittorrent e FenixFlix
+
+| Ícone | Identificação no AIOStreams |
+|---|---|
+| <img src="marcas/qbittorrent.png" width="28" alt="qBittorrent"> | O campo `service` deve ser `qbittorrent`. O ícone identifica o serviço com ou sem cache. A [configuração do qBittorrent](https://aiostreams.org/guides/qbittorrent/) é opcional e requer uma instância com acesso aos arquivos. |
+| <img src="addons/fenixflix.png" width="28" alt="FenixFlix"> | O campo `addon` deve indicar FenixFlix, Fenix Flix ou Fenix-Flix. O ícone vem do [manifesto do addon](https://fenixflix.fenixhub.online/manifest.json). O template inclui o addon apenas no perfil PT-BR. |
+
+A atualização do pacote basta para os dois ícones. Nenhuma das regras lê o nome do arquivo, ativa uma conta ou altera a pontuação. O template mantém o identificador e o caminho de sincronização originais.
 
 ## Ajustar o tamanho na lista de versões
 
@@ -66,4 +75,4 @@ Com `fonttools` instalado, execute `python make_badges.py --font BarlowSemiConde
 
 ## Manutenção
 
-Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) gera os dois arquivos JSON a partir da versão original em `5607f7f` e da tabela de idiomas. O identificador do template e os links de sincronização são mantidos. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.
+Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) reproduz a base do template 1.1.0 e do pacote 1.0.2 a partir da versão original em `5607f7f` e da tabela de idiomas. Para incluir o nome e os dois selos da publicação atual, aplique em seguida, em um clone limpo, `git diff 498c4f3 HEAD -- badges.json templates/Prokyo-AIO-BR.json | git apply`. Confirme que `git diff -- badges.json templates/Prokyo-AIO-BR.json` fica vazio. A Community lê os JSONs versionados. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.

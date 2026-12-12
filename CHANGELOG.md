@@ -1,8 +1,14 @@
 # Prokyo | Cinema Badges
 
+## 1.0.3 (2026-12-12)
+
+- Added the **qBittorrent** service icon used by AIOStreams. It identifies the service for both cached and uncached results. Check availability separately.
+- Added the **FenixFlix** phoenix from the addon manifest. It appears when the addon name matches FenixFlix, Fenix Flix or Fenix-Flix. A filename alone cannot trigger either icon.
+- The pack now has 233 rules, including 64 for addons and indexers and 19 for services. Both icons work with existing [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) configurations. Updating the pack leaves services, language selection and ranking unchanged.
+
 ## 1.0.2 (2026-12-11)
 
-- Added 90 language icons for the 45 new choices in [Prokyo | AIO BR](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio-br). The pack now contains 231 rules.
+- Added 90 language icons for the 45 new choices in [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio). The pack now contains 231 rules.
 - One language badge per version. A green speaker means audio and a gold subtitle icon means subtitles. When both match, audio wins.
 - Format and channel badges read the selected track markers. The original PT icons and the audio fallback for existing PT profiles are unchanged.
 
@@ -14,4 +20,4 @@
 
 ## 1.0.0 (2026-12-06)
 
-- Initial release with 141 rules, HDR priority, Portuguese audio and subtitle identification, track-aware audio badges and Prokyo | AIO BR integration.
+- Initial release with 141 rules, HDR priority, Portuguese audio and subtitle identification, track-aware audio badges and Prokyo | AIO integration.
