@@ -1,10 +1,27 @@
-# Prokyo | AIO + Cinema Badges
+# Prokyo | AIO · Cinema Badges · Cinema Text
 
 **Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) e escolha o idioma. Em **Configurações → Reprodução → Versões → Selos**, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges). Para trocar o idioma, reaplique o template e revise as mudanças antes de salvar. Quem já usa o perfil PT-BR pode manter a configuração atual.
 
 **English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio), select a language and link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**. To switch languages, reapply the template and review the changes before saving. No second language setting is needed in the badge pack.
 
 [Template JSON](templates/Prokyo-AIO-BR.json) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
+
+## Cinema Text
+
+**Português** · Para clientes como o Nuvio, aplique primeiro o template e depois importe [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) em **Formatter** no AIOStreams. Salve a configuração. Se reaplicar o template, selecione o formatter de novo. O pacote de selos é opcional.
+
+**English** · For clients such as Nuvio, apply the template first. Then import [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) under **Formatter** in AIOStreams and save. Reapplying the template restores its compact formatter. Select Cinema Text again to restore this layout. No badge pack is required.
+
+```text
+🔊 EN · 4K · WEB-DL · DV · HEVC
+DD+ · 5.1 · Comet → AIOStreams
+24.47 GB · 25.9 ᴹᵇᵖˢ · 🌱 150 · 🔬 ST · 89050 ᴘᴛꜱ
+Sample.mkv
+```
+
+**🔊 EN** indicates English audio. **SUB EN** indicates English subtitles when English audio was not identified. Language and audio labels depend on Prokyo's matching rules. Video and edition labels use structured metadata. The filename preserves additional release details. Line wrapping and emoji support vary by client.
+
+[Formatter JSON](formatters/Prokyo-Cinema-Text.json) · [Formatter changelog](formatters/CHANGELOG.md)
 
 ## Como ler os selos
 
