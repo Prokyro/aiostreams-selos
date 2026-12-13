@@ -87,9 +87,23 @@ O pacote tem 233 regras de selos. Os 19 serviços usam as imagens da [aba Servi�
 
 A atualização do pacote basta para os dois ícones. Nenhuma das regras lê o nome do arquivo, ativa uma conta ou altera a pontuação. O template mantém o identificador e o caminho de sincronização originais.
 
-## Ajustar o tamanho na lista de versões
+## Cinema UI – Enhanced Version List
 
-Em **Configurações → Tema → CSS personalizado**, use o conteúdo de [selos-grandes.css](selos-grandes.css) e selecione **Aplicar CSS → Manter**. Se o tema já contém o bloco Selos AIOStreams, substitua esse bloco pela versão atual. A altura padrão fica em 20 px, ou 22 px em janelas com pelo menos 1440 px de largura. O logo Full HD da Sony ganha 4 px de altura para melhorar a leitura. O aplicativo salva o tema na conta. [Documentação do tema](https://aiostreams.org/reference/web-app-css/)
+[Community](https://community.aiostreams.org/i/6ne47h2mws/cinema-ui-enhanced-version-list) · [CSS](selos-grandes.css) · [Changelog](css/CHANGELOG.md) · [AIOStreams theme guide](https://aiostreams.org/reference/web-app-css/)
+
+![Cinema UI 1.0.1 preview with sample data, a white selected filter and the default AIOStreams keyboard focus ring](css/cinema-ui.jpg)
+
+**Português** · O Cinema UI amplia os selos e os posiciona acima dos detalhes de cada versão. A partir da versão 1.0.1, o AIOStreams controla a aparência dos filtros selecionados, dos botões de reprodução e do foco. As imagens dos selos mantêm suas próprias cores.
+
+1. Abra **Configurações → Tema → CSS da comunidade ou por URL**.
+2. Procure **Cinema UI – Enhanced Version List** ou adicione `https://community.aiostreams.org/s/6ne47h2mws`. Se já estiver instalado, aplique a atualização manualmente.
+3. Se usava uma cópia em **CSS personalizado**, remova apenas o trecho antigo do Cinema UI. Esse campo tem prioridade e aceita o conteúdo do CSS. Cole endereços no campo de URL.
+
+**English** · Cinema UI places larger badges above each version’s details. From 1.0.1, AIOStreams controls the selected filters, play icons and focus indicators. Badge artwork keeps its original colours.
+
+1. Open **Settings → Theme → CSS from the community or an address**.
+2. Find **Cinema UI – Enhanced Version List** or add `https://community.aiostreams.org/s/6ne47h2mws`. If already installed, apply the update manually.
+3. If you previously pasted Cinema UI into **Custom CSS**, remove only the old Cinema UI block. Custom CSS takes priority and expects CSS code. Paste links in the URL field.
 
 ## Origem das marcas
 
