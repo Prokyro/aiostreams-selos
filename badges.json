@@ -1515,6 +1515,15 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/fenixflix.png"
     },
     {
+      "label": "Telegram",
+      "match": "^Telegram(?:[ _-]?V[ií]deos?)?$",
+      "fields": [
+        "addon"
+      ],
+      "group": "aiostreams-selos-addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/telegram.svg"
+    },
+    {
       "label": "Crawler",
       "match": "^(?:Usenet[ -]?)?Crawler$",
       "fields": [
