@@ -1,5 +1,10 @@
 # Prokyo | Cinema Badges
 
+## 1.0.4 (2026-12-15)
+
+- Added the [official Telegram icon](https://telegram.org/tour/screenshots#logos) for Telegram and Telegram Videos. It matches the addon name only, including common spacing, hyphen and accent variations.
+- The pack now has 234 rules, including 65 for addons and indexers. All 233 previous rules are unchanged. The service badge is independent. A direct result with no identified service shows the Telegram icon on its own.
+
 ## 1.0.3 (2026-12-12)
 
 - Added the **qBittorrent** service icon used by AIOStreams. It identifies the service for both cached and uncached results. Check availability separately.
