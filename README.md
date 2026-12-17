@@ -6,6 +6,22 @@
 
 [Template JSON](templates/Prokyo-AIO-BR.json) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
 
+## Quick Filters by Resolution 1.0.1
+
+**English** · **Debrid** matches the AIOStreams `debrid` type. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results. A service such as TorBox or AIOStreams can return both types. Direct P2P and HTTP results remain available under All and their detected resolution.
+
+1. In the AIOStreams app, open **Settings → Playback → Versions → Quick filters** and link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). If the pack is already linked, check for updates.
+2. If you applied [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) 1.2.1, the two rules are already included. Otherwise, in the configurator open **Filters → Stream Expression → Ranked Stream Expressions**. Add the [JSON list](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Synced URLs** if allowed, or add the following two expressions individually with score **0**. Keep your existing rules and add each expression only once.
+
+- `/* Prokyo QF Debrid */ type(streams, 'debrid')`
+- `/* Prokyo QF Usenet */ type(streams, 'usenet', 'stremio-usenet')`
+
+Save your configuration and fetch fresh versions in the app. The nine resolution filters work independently. Cinema UI hides filters with no matches.
+
+**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule ou atualize o pacote. O template **Prokyo | AIO 1.2.1** já inclui as duas regras nos 46 idiomas. Para manter seu perfil atual, adicione apenas as duas expressões acima em **Filters → Stream Expression → Ranked Stream Expressions** com pontuação **0**, ou use a [lista sincronizada](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) se a instância permitir. Salve e pesquise novamente as versões. Os nove filtros de resolução continuam funcionando de forma independente.
+
+[Quick filters JSON](filtros-resolucao.json) · [Quick filters changelog](quick-filters/CHANGELOG.md)
+
 ## Cinema Text
 
 **Português** · Para clientes como o Nuvio, aplique primeiro o template e depois importe [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) em **Formatter** no AIOStreams. Salve a configuração. Se reaplicar o template, selecione o formatter de novo. O pacote de selos é opcional.

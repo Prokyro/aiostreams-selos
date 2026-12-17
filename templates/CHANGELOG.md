@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 (2026-12-16)
+
+- Added two zero-score ranked expressions for **Debrid** and **Usenet** in all 46 language profiles. Scores, sort order, addons, language preferences and formatter settings are unchanged.
+- Link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) 1.0.1 in the app to see the buttons. Existing profiles can add just the two [stream type expressions](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Ranked Stream Expressions** without reapplying the template.
+
 ## 1.2.0 (2026-12-12)
 
 - The formatter now shows file size, bitrate, seeder count or Usenet age, failovers, MediaInfo source and score in that order. 🌱 0 means zero seeders and 🌱 ? means the count is unknown. Nonzero scores appear in full with ᴘᴛꜱ.
