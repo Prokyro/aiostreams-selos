@@ -1,8 +1,8 @@
 # Prokyo | AIO · Cinema Badges · Cinema Text
 
-**Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) e escolha o idioma. Em **Configurações → Reprodução → Versões → Selos**, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges). Para trocar o idioma, reaplique o template e revise as mudanças antes de salvar. Quem já usa o perfil PT-BR pode manter a configuração atual.
+**Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) **1.2.2** e escolha o idioma. Em **Exibição das versões**, escolha **Compacto com selos** (padrão) ou **Cinema Text** para ver os detalhes em texto. Para usar os ícones do modo compacto, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) em **Configurações → Reprodução → Versões → Selos**.
 
-**English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio), select a language and link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**. To switch languages, reapply the template and review the changes before saving. No second language setting is needed in the badge pack.
+**English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) **1.2.2** and choose a language. Under **Stream layout**, select **Compact with badges** (default) or **Cinema Text** for full details in text. For icons in the compact layout, link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**.
 
 [Template JSON](templates/Prokyo-AIO-BR.json) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
 
@@ -11,22 +11,22 @@
 **English** · **Debrid** matches the AIOStreams `debrid` type. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results. A service such as TorBox or AIOStreams can return both types. Direct P2P and HTTP results remain available under All and their detected resolution.
 
 1. In the AIOStreams app, open **Settings → Playback → Versions → Quick filters** and link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). Already linked? Leave it linked. The app updates the pack automatically and may keep a cached copy for several hours. Version 1.0.1 shows **11 quick filters** in the pack list.
-2. If you applied [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) 1.2.1, the two rules are already included. Otherwise, in the configurator open **Filters → Stream Expression → Ranked Stream Expressions**. Add the [JSON list](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Synced URLs** if allowed, or add the following two expressions individually with score **0**. Keep your existing rules and add each expression only once.
+2. If you applied [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) 1.2.1 or later, the two rules are already included. Otherwise, in the configurator open **Filters → Stream Expression → Ranked Stream Expressions**. Add the [JSON list](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Synced URLs** if allowed, or add the following two expressions individually with score **0**. Keep your existing rules and add each expression only once.
 
 - `/* Prokyo QF Debrid */ type(streams, 'debrid')`
 - `/* Prokyo QF Usenet */ type(streams, 'usenet', 'stremio-usenet')`
 
 Save your configuration and fetch fresh versions in the app. The nine resolution filters work independently. Cinema UI hides filters with no matches.
 
-**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule o pacote uma vez. A atualização é automática e pode levar algumas horas. A versão 1.0.1 mostra **11 filtros rápidos** na lista de pacotes. O template **Prokyo | AIO 1.2.1** já inclui as duas regras nos 46 idiomas. Para manter seu perfil atual, adicione apenas as duas expressões acima em **Filters → Stream Expression → Ranked Stream Expressions** com pontuação **0**, ou use a [lista sincronizada](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) se a instância permitir. Salve e pesquise novamente as versões. Os nove filtros de resolução continuam funcionando de forma independente.
+**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule o pacote uma vez. A atualização é automática e pode levar algumas horas. A versão 1.0.1 mostra **11 filtros rápidos** na lista de pacotes. A partir da versão 1.2.1, o **Prokyo | AIO** já inclui as duas regras nos 46 idiomas. Para manter seu perfil atual, adicione apenas as duas expressões acima em **Filters → Stream Expression → Ranked Stream Expressions** com pontuação **0**, ou use a [lista sincronizada](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) se a instância permitir. Salve e pesquise novamente as versões. Os nove filtros de resolução continuam funcionando de forma independente.
 
 [Quick filters JSON](filtros-resolucao.json) · [Quick filters changelog](quick-filters/CHANGELOG.md)
 
 ## Cinema Text
 
-**Português** · Para clientes como o Nuvio, aplique primeiro o template e depois importe [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) em **Formatter** no AIOStreams. Salve a configuração. Se reaplicar o template, selecione o formatter de novo. O pacote de selos é opcional.
+**Português** · O template 1.2.2 inclui o Cinema Text 1.0.0. Para usar no Nuvio ou em outro cliente sem selos, escolha **Cinema Text** durante a importação. Para mudar apenas a exibição de um perfil existente, abra **Formatter → Change → Community**, escolha [Prokyo | Cinema Text](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) e salve. Se reaplicar o template, confira o formato antes de salvar. Os pacotes de selos já vinculados continuam ativos até você desativá-los no app.
 
-**English** · For clients such as Nuvio, apply the template first. Then import [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) under **Formatter** in AIOStreams and save. Reapplying the template restores its compact formatter. Select Cinema Text again to restore this layout. No badge pack is required.
+**English** · Template 1.2.2 includes Cinema Text 1.0.0. For Nuvio or any client without badges, choose **Cinema Text** during import. To change only the display on an existing profile, open **Formatter → Change → Community**, select [Prokyo | Cinema Text](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) and save. If you reapply the template, check the layout before saving. Linked badge packs stay active until you disable them in the app.
 
 ```text
 🔊 EN · 4K · WEB-DL · DV · HEVC
@@ -58,7 +58,11 @@ Nos novos perfis, a faixa escolhida determina a pontuação de áudio, o formato
 
 [Lista dos 46 idiomas e códigos](tools/languages.json) · [Documentação do AIOStreams](https://aiostreams.org/reference/version-badges/)
 
-## Prokyo | AIO · 1.2.0
+## Prokyo | AIO · 1.2.2
+
+Both layouts use the same 46 language profiles, scoring, quick filters and addon settings. To switch languages, reapply the template and review the changes before saving.
+
+Os dois formatos usam os mesmos 46 perfis de idioma, pontuação, filtros rápidos e configurações de addons. Para trocar de idioma, reaplique o template e revise as alterações antes de salvar.
 
 **Manter addons já instalados** is off by default. Enable it to keep your installed addons, catalog settings, groups, fetching strategy and other addon-specific settings. Check the service selection separately. Your saved language takes precedence over the initial selection when the wizard has a valid saved choice.
 

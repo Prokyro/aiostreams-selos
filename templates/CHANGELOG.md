@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2 (2026-12-19)
+
+- Choose **Compact with badges** or **Cinema Text** during import. Compact keeps the previous layout. Link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) separately for icons.
+- **Cinema Text** includes the full [standalone formatter](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) 1.0.0. It shows language, video, audio, source and service details in text when available. No separate formatter import is needed.
+- Both options use the same 46 language profiles, scoring, quick filter rules and addon retention setting. The choice changes the formatter only. It leaves any linked badge packs in place.
+
 ## 1.2.1 (2026-12-16)
 
 - Added two zero-score ranked expressions for **Debrid** and **Usenet** in all 46 language profiles. Scores, sort order, addons, language preferences and formatter settings are unchanged.
