@@ -1,6 +1,20 @@
 {
   "quickFilters": [
     {
+      "name": "Debrid",
+      "query": "/^Prokyo QF Debrid$/",
+      "fields": [
+        "rseMatched"
+      ]
+    },
+    {
+      "name": "Usenet",
+      "query": "/^Prokyo QF Usenet$/",
+      "fields": [
+        "rseMatched"
+      ]
+    },
+    {
       "name": "4K · 2160p",
       "query": "/^(?:2160p|4k|uhd|3840x2160|4096x2160)$/",
       "fields": [

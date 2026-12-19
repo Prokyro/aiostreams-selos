@@ -1,11 +1,76 @@
-# Selos para AIOStreams
+# Prokyo | AIO · Cinema Badges · Cinema Text
 
-Em **Configurações → Reprodução → Versões → Selos**, vincule o [endereço do pacote](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/badges.json). O AIOStreams atualiza o pacote periodicamente e sincroniza a configuração entre dispositivos da mesma conta, inclusive TVs. [Documentação do AIOStreams](https://aiostreams.org/reference/version-badges/)
+**Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) e escolha o idioma. Em **Configurações → Reprodução → Versões → Selos**, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges). Para trocar o idioma, reaplique o template e revise as mudanças antes de salvar. Quem já usa o perfil PT-BR pode manter a configuração atual.
 
-- O alto-falante verde-claro com **PT** aparece quando a versão entra em `Dublado PT - em cache` ou `Dublado PT - sem cache`.
-- O ícone dourado de legendas com **PT** aparece quando a versão entra em `Legendado PT - em cache` ou `Legendado PT - sem cache`.
+**English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio), select a language and link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**. To switch languages, reapply the template and review the changes before saving. No second language setting is needed in the badge pack.
 
-Os dois selos leem a preferência selecionada (`seMatched`). A classificação pode vir da faixa ou de uma indicação aceita pelas regras da configuração. Português do Brasil, de Portugal e sem região usam os mesmos ícones.
+[Template JSON](templates/Prokyo-AIO-BR.json) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
+
+## Quick Filters by Resolution 1.0.1
+
+**English** · **Debrid** matches the AIOStreams `debrid` type. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results. A service such as TorBox or AIOStreams can return both types. Direct P2P and HTTP results remain available under All and their detected resolution.
+
+1. In the AIOStreams app, open **Settings → Playback → Versions → Quick filters** and link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). Already linked? Leave it linked. The app updates the pack automatically and may keep a cached copy for several hours. Version 1.0.1 shows **11 quick filters** in the pack list.
+2. If you applied [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) 1.2.1, the two rules are already included. Otherwise, in the configurator open **Filters → Stream Expression → Ranked Stream Expressions**. Add the [JSON list](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Synced URLs** if allowed, or add the following two expressions individually with score **0**. Keep your existing rules and add each expression only once.
+
+- `/* Prokyo QF Debrid */ type(streams, 'debrid')`
+- `/* Prokyo QF Usenet */ type(streams, 'usenet', 'stremio-usenet')`
+
+Save your configuration and fetch fresh versions in the app. The nine resolution filters work independently. Cinema UI hides filters with no matches.
+
+**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule o pacote uma vez. A atualização é automática e pode levar algumas horas. A versão 1.0.1 mostra **11 filtros rápidos** na lista de pacotes. O template **Prokyo | AIO 1.2.1** já inclui as duas regras nos 46 idiomas. Para manter seu perfil atual, adicione apenas as duas expressões acima em **Filters → Stream Expression → Ranked Stream Expressions** com pontuação **0**, ou use a [lista sincronizada](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) se a instância permitir. Salve e pesquise novamente as versões. Os nove filtros de resolução continuam funcionando de forma independente.
+
+[Quick filters JSON](filtros-resolucao.json) · [Quick filters changelog](quick-filters/CHANGELOG.md)
+
+## Cinema Text
+
+**Português** · Para clientes como o Nuvio, aplique primeiro o template e depois importe [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) em **Formatter** no AIOStreams. Salve a configuração. Se reaplicar o template, selecione o formatter de novo. O pacote de selos é opcional.
+
+**English** · For clients such as Nuvio, apply the template first. Then import [Cinema Text](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/formatters/Prokyo-Cinema-Text.json) under **Formatter** in AIOStreams and save. Reapplying the template restores its compact formatter. Select Cinema Text again to restore this layout. No badge pack is required.
+
+```text
+🔊 EN · 4K · WEB-DL · DV · HEVC
+DD+ · 5.1 · Comet → AIOStreams
+24.47 GB · 25.9 ᴹᵇᵖˢ · 🌱 150 · 🔬 ST · 89050 ᴘᴛꜱ
+Sample.mkv
+```
+
+**🔊 EN** indicates English audio. **SUB EN** indicates English subtitles when English audio was not identified. Language and audio labels depend on Prokyo's matching rules. Video and edition labels use structured metadata. The filename preserves additional release details. Line wrapping and emoji support vary by client.
+
+[Formatter JSON](formatters/Prokyo-Cinema-Text.json) · [Formatter changelog](formatters/CHANGELOG.md)
+
+## Como ler os selos
+
+| Idioma escolhido | Áudio | Legenda |
+|---|---|---|
+| Português (Brasil) | ![Áudio PT](pt/audio-pt.png) | ![Legenda PT](pt/legendas-pt.png) |
+| English | ![English audio](languages/audio-en.png) | ![English subtitles](languages/subs-en.png) |
+| Japanese | ![Japanese audio](languages/audio-ja.png) | ![Japanese subtitles](languages/subs-ja.png) |
+| Spanish | ![Spanish audio](languages/audio-es.png) | ![Spanish subtitles](languages/subs-es.png) |
+
+O alto-falante verde indica áudio. O ícone dourado indica legenda. Cada versão mostra no máximo um desses símbolos. O áudio vence quando há os dois. Uma versão sem correspondência continua disponível, sem o símbolo de idioma. Dentro de cada categoria, versões em cache aparecem primeiro.
+
+O pacote lê a preferência vencedora em `seMatched`. As faixas, os metadados e os nomes de arquivo disponíveis determinam a classificação. Um selo de idioma pode refletir uma indicação sem confirmação por sondagem. Metadados incorretos ou descartados pelo servidor podem impedir o reconhecimento, inclusive códigos de Punjabi sem título de faixa em algumas versões.
+
+**Português (Brasil)** preserva as regras da versão 1.0.0, incluindo grupos, FenixFlix, variantes de português e o uso de áudio geral nas versões sem áudio PT. Os 45 perfis novos usam STorz, Comet e Meteor como base, sem as listas de grupos brasileiros. Um marcador genérico como DUAL, MULTI ou DUBLADO sozinho não identifica o idioma.
+
+Nos novos perfis, a faixa escolhida determina a pontuação de áudio, o formato e os canais. Se apenas o nome do arquivo indicar o idioma, o pacote não atribui àquela faixa o formato de outro áudio. Na presença de várias faixas válidas, a prioridade é Atmos → DTS:X → TrueHD → DTS-HD MA → DD+. Os canais acompanham o formato prioritário. Exemplo com inglês DD+ 5.1 e japonês Atmos 7.1 — ao escolher English aparece EN com DD+ 5.1 e ao escolher Japanese aparece JA com Atmos 7.1.
+
+[Lista dos 46 idiomas e códigos](tools/languages.json) · [Documentação do AIOStreams](https://aiostreams.org/reference/version-badges/)
+
+## Prokyo | AIO · 1.2.0
+
+**Manter addons já instalados** is off by default. Enable it to keep your installed addons, catalog settings, groups, fetching strategy and other addon-specific settings. Check the service selection separately. Your saved language takes precedence over the initial selection when the wizard has a valid saved choice.
+
+Ative **Manter addons já instalados** para preservar os addons, os catálogos, os grupos, a estratégia de busca e as configurações que fazem referência aos addons. Com a opção desativada, o template aplica a lista do idioma escolhido. Revise a seleção de serviços separadamente.
+
+`24.47 GB · 25.9 ᴹᵇᵖˢ · 🌱 150 · ↪ +2 · 🔬 ST · 89050 ᴘᴛꜱ`
+
+## Seeders
+
+**English** · AIOStreams torrents display the reported seeder count even when marked as cached. The formatter shows **🌱 0** for zero and **🌱 ?** when the count is unavailable. The count comes from the stream data and can change over time.
+
+**Português** · Nos 46 perfis, o formatter mostra os seeders em torrents do serviço AIOStreams, com ou sem cache. A contagem informada aparece como **🌱 15**, o zero como **🌱 0** e a ausência de informação como **🌱 ?**. O P2P direto continua exibindo a contagem. Os demais serviços de debrid mantêm a contagem apenas quando o cache é falso. Usenet continua mostrando a idade quando disponível.
 
 ## Prioridade de HDR e Dolby Vision
 
@@ -19,25 +84,43 @@ O selo `10BIT` usa o mesmo grupo `hdr` e fica depois de Dolby Vision, HDR10+, HD
 
 Se um arquivo trouxer `10bit` sem nenhuma tag HDR identificada, o selo 10BIT também aparece; **não é necessário existir uma tag SDR explícita**. A regra remove redundância visual, mas não confirma a profundidade de cor por FFprobe, não muda a classificação dos streams e não exige qualquer alteração nas Ranked Stream Expressions.
 
-## Integração com a configuração AIO PT Qualidade (14/11/2026)
-
-Os selos de português permanecem vinculados ao campo **`seMatched`** e às quatro preferências `Dublado PT - em cache`, `Dublado PT - sem cache`, `Legendado PT - em cache` e `Legendado PT - sem cache`. Isso acompanha tanto as regras `Audio PT confirmado/indicado` quanto `Legenda PT confirmada/indicada` da configuração, sem exigir nenhuma alteração nela.
-
-Quando a mesma versão for classificada como dublada e legendada, a preferência `Dublado` e a prioridade do grupo `aiostreams-selos-pt` exibem apenas o selo de áudio. **Importante:** um ícone de português reflete a classificação aceita pela configuração; ele não prova, por si só, que a faixa foi verificada por FFprobe.
-
 ## Origem de cada versão
 
-A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 64 regras de origem cobrem a seção **Streams** do mercado e indexadores Torznab/Newznab. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
+A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 66 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e os addons personalizados FenixFlix e Telegram Videos. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
 
 As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
 
 Para retirar a origem do título em um formatter personalizado, remova o bloco `{? · {addon.name}?}` do **Name Template** quando ele estiver presente. O AIOStreams fornece a origem ao selo independentemente do texto do formatter.
 
-O pacote tem 142 selos. Os 18 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/302f93c3908f239f84faf28c94b357bc0583b03d/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
+O pacote tem 235 regras de selos. Os 19 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/3c17e08fb8c8d28d17bb68ec544897b9c072c5e7/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
 
-## Ajustar o tamanho na lista de versões
+### Telegram, qBittorrent e FenixFlix
 
-Em **Configurações → Tema → CSS personalizado**, use o conteúdo de [selos-grandes.css](selos-grandes.css) e selecione **Aplicar CSS → Manter**. Se o tema já contém o bloco Selos AIOStreams, substitua esse bloco pela versão atual. A altura padrão fica em 20 px, ou 22 px em janelas com pelo menos 1440 px de largura. O logo Full HD da Sony ganha 4 px de altura para melhorar a leitura. O aplicativo salva o tema na conta. [Documentação do tema](https://aiostreams.org/reference/web-app-css/)
+| Ícone | Identificação no AIOStreams |
+|---|---|
+| <img src="addons/telegram.svg" width="28" alt="Telegram"> | O [ícone oficial](https://telegram.org/tour/screenshots#logos) aparece quando o campo `addon` indica Telegram ou Telegram Videos. Aceita também Video, Vídeo e Vídeos, com ou sem espaço, hífen ou sublinhado. O selo de serviço é independente e só aparece quando a regra correspondente é atendida. |
+| <img src="marcas/qbittorrent.png" width="28" alt="qBittorrent"> | O campo `service` deve ser `qbittorrent`. O ícone identifica o serviço com ou sem cache. A [configuração do qBittorrent](https://aiostreams.org/guides/qbittorrent/) é opcional e requer uma instância com acesso aos arquivos. |
+| <img src="addons/fenixflix.png" width="28" alt="FenixFlix"> | O campo `addon` deve indicar FenixFlix, Fenix Flix ou Fenix-Flix. O ícone vem do [manifesto do addon](https://fenixflix.fenixhub.online/manifest.json). O template inclui o addon apenas no perfil PT-BR. |
+
+A atualização do pacote basta para os três ícones. Nenhuma das regras lê o nome do arquivo, ativa uma conta ou altera a pontuação. O template mantém o identificador e o caminho de sincronização originais.
+
+## Cinema UI – Enhanced Version List
+
+[Community](https://community.aiostreams.org/i/6ne47h2mws/cinema-ui-enhanced-version-list) · [CSS](selos-grandes.css) · [Changelog](css/CHANGELOG.md) · [AIOStreams theme guide](https://aiostreams.org/reference/web-app-css/)
+
+![Cinema UI 1.0.1 preview with sample data, a white selected filter and the default AIOStreams keyboard focus ring](css/cinema-ui.jpg)
+
+**Português** · O Cinema UI amplia os selos e os posiciona acima dos detalhes de cada versão. A partir da versão 1.0.1, o AIOStreams controla a aparência dos filtros selecionados, dos botões de reprodução e do foco. As imagens dos selos mantêm suas próprias cores.
+
+1. Abra **Configurações → Tema → CSS da comunidade ou por URL**.
+2. Procure **Cinema UI – Enhanced Version List** ou adicione `https://community.aiostreams.org/s/6ne47h2mws`. Se já estiver instalado, aplique a atualização manualmente.
+3. Se usava uma cópia em **CSS personalizado**, remova apenas o trecho antigo do Cinema UI. Esse campo tem prioridade e aceita o conteúdo do CSS. Cole endereços no campo de URL.
+
+**English** · Cinema UI places larger badges above each version’s details. From 1.0.1, AIOStreams controls the selected filters, play icons and focus indicators. Badge artwork keeps its original colours.
+
+1. Open **Settings → Theme → CSS from the community or an address**.
+2. Find **Cinema UI – Enhanced Version List** or add `https://community.aiostreams.org/s/6ne47h2mws`. If already installed, apply the update manually.
+3. If you previously pasted Cinema UI into **Custom CSS**, remove only the old Cinema UI block. Custom CSS takes priority and expects CSS code. Paste links in the URL field.
 
 ## Origem das marcas
 
@@ -52,10 +135,6 @@ As marcas identificam os serviços, formatos e coleções que o aplicativo detec
 
 Com `fonttools` instalado, execute `python make_badges.py --font BarlowSemiCondensed-Bold.ttf`. Use a [Barlow Semi Condensed Bold](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed), de Jeremy Tribby, sob SIL Open Font License.
 
-## Integração por faixa de áudio (14/11/2026)
+## Manutenção
 
-O formato de áudio (Atmos, DTS:X, TrueHD, DTS-HD MA e DD+) e os canais (7.1 / 5.1) agora usam `rseMatched` da configuração **AIO PT Qualidade** atualizada, e não os `audioTags` / `audioChannels` agregados do arquivo. Dessa forma, áudio português DD+ 5.1 + áudio inglês Atmos mostra DD+ e 5.1, e não o Atmos inglês.
-
-As novas expressões de pontuação zero são `Faixa PT <formato>`, `Canais PT <canais>`, `Áudio geral <formato>` e `Canais gerais <canais>`. A detecção usa a mesma faixa que possui idioma português (independente da variante PT-BR/PT-PT); faixas sem idioma podem ser consideradas quando o título da faixa declara português. Sem faixa portuguesa detectada, o selo de áudio geral é usado **somente quando o stream não foi classificado como áudio PT**. Quando o português é apenas indicado por nome/indexador e o formato da faixa não está disponível, os selos de formato/canais são omitidos em vez de exibir o codec da trilha estrangeira.
-
-**Importante:** é necessário importar a configuração AIOStreams correspondente, com as 14 regras classificadas adicionadas; o pacote de badges, por si só, não enxerga as faixas de áudio. Todas essas regras têm score 0 e não alteram a pontuação. Os símbolos, imagens, URLs dos arquivos e demais regras do pacote foram preservados.
+Em um clone com o histórico completo, `python tools/build.py` (Python 3.10+) reproduz a base do template 1.1.0 e do pacote 1.0.2 a partir da versão original em `5607f7f` e da tabela de idiomas. Para incluir as atualizações posteriores dos dois arquivos da publicação atual, aplique em seguida, em um clone limpo, `git diff 498c4f3 HEAD -- badges.json templates/Prokyo-AIO-BR.json | git apply`. Confirme que `git diff -- badges.json templates/Prokyo-AIO-BR.json` fica vazio. A Community lê os JSONs versionados. O pacote de ícones segue o padrão de cores e dimensões dos símbolos PT.

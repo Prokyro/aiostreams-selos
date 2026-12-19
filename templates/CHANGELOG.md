@@ -1,0 +1,33 @@
+# Changelog
+
+## 1.2.1 (2026-12-16)
+
+- Added two zero-score ranked expressions for **Debrid** and **Usenet** in all 46 language profiles. Scores, sort order, addons, language preferences and formatter settings are unchanged.
+- Link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) 1.0.1 in the app to see the buttons. Existing profiles can add just the two [stream type expressions](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Ranked Stream Expressions** without reapplying the template.
+
+## 1.2.0 (2026-12-12)
+
+- The formatter now shows file size, bitrate, seeder count or Usenet age, failovers, MediaInfo source and score in that order. 🌱 0 means zero seeders and 🌱 ? means the count is unknown. Nonzero scores appear in full with ᴘᴛꜱ.
+- Enable **Manter addons já instalados** to keep your installed addons and their related settings. Leave it off to use the addons for your selected language. All 46 language profiles remain available.
+
+## 1.1.2 (2026-12-12)
+
+- Torrents served by AIOStreams now show the seeder count even when marked as cached. A reported zero appears as **⇄ 0❦**. If the source supplies no count, the formatter shows **⇄ ?❦**.
+- Direct P2P and other debrid services keep their previous display rules. Usenet results still show age when available. The change applies to all 46 profiles and leaves ranking, filters and badges unchanged.
+
+## 1.1.1 (2026-12-12)
+
+- The template now appears as **Prokyo | AIO** in the Community and on import. The template ID, sync link, 46 language profiles and ranking rules are unchanged.
+- [Cinema Badges 1.0.3](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) identifies qBittorrent by service and FenixFlix by addon. Existing users can update the pack without reimporting the template. FenixFlix stays exclusive to the Brazilian Portuguese profile in this template.
+
+## 1.1.0 (2026-12-11)
+
+- Choose one of 46 languages for audio and subtitles during import. Brazilian Portuguese keeps all settings from version 1.0.0.
+- The other 45 profiles prioritize matching audio, then matching subtitles, then all other versions. Cached versions come first within each group.
+- The new profiles identify languages from tracks, metadata and release names. Brazilian release group lists and FenixFlix remain exclusive to the Brazilian Portuguese profile.
+- In the new profiles, audio scores, format badges and channel badges follow the matching audio track. The template skips identified commentary, audio description and forced subtitles when checking for a language match.
+- Link [Prokyo | Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) to see the language icons.
+
+## 1.0.0 (2026-12-06)
+
+- Initial release with Portuguese audio and subtitle priority, quality ranking based on bitrate, HDR and audio, and a custom stream formatter.

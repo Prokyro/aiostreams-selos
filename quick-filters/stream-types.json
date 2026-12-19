@@ -1,0 +1,12 @@
+[
+  {
+    "expression": "/* Prokyo QF Debrid */ type(streams, 'debrid')",
+    "score": 0,
+    "enabled": true
+  },
+  {
+    "expression": "/* Prokyo QF Usenet */ type(streams, 'usenet', 'stremio-usenet')",
+    "score": 0,
+    "enabled": true
+  }
+]
