@@ -1544,6 +1544,16 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/althub.png"
     },
     {
+      "label": "NZBgeek",
+      "match": "^NZB[ -]?[Gg]eek$",
+      "fields": [
+        "addon",
+        "indexer"
+      ],
+      "group": "aiostreams-selos-addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/nzbgeek.png"
+    },
+    {
       "label": "NzbNest",
       "match": "^NzbNest$",
       "fields": [
