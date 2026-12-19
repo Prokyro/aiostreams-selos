@@ -86,23 +86,25 @@ Se um arquivo trouxer `10bit` sem nenhuma tag HDR identificada, o selo 10BIT tam
 
 ## Origem de cada versão
 
-A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 66 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e os addons personalizados FenixFlix e Telegram Videos. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
+A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 67 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e os addons personalizados FenixFlix, Telegram Videos e Scrapist. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
 
 As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
 
 Para retirar a origem do título em um formatter personalizado, remova o bloco `{? · {addon.name}?}` do **Name Template** quando ele estiver presente. O AIOStreams fornece a origem ao selo independentemente do texto do formatter.
 
-O pacote tem 235 regras de selos. Os 19 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/3c17e08fb8c8d28d17bb68ec544897b9c072c5e7/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
+O pacote tem 236 regras de selos. Os 19 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/3c17e08fb8c8d28d17bb68ec544897b9c072c5e7/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
 
-### Telegram, qBittorrent e FenixFlix
+### Scrapist, NZBgeek, Telegram, qBittorrent e FenixFlix
 
 | Ícone | Identificação no AIOStreams |
 |---|---|
+| <img src="addons/scrapist.png" width="28" alt="Scrapist"> | O [símbolo do Scrapist](https://scrapist.tv/addon/scrapist.png) identifica o valor `Scrapist` no campo `addon`. |
+| <img src="addons/nzbgeek.png" width="28" alt="NZBgeek"> | O [mascote do NZBgeek](https://nzbgeek.info/apple-touch-icon.png) identifica `NZBgeek`, `NZB Geek`, `NZB-Geek` e `NZB_Geek` em `addon` ou `indexer`. A regra tem prioridade sobre as de Newznab, Prowlarr e NZBHydra. |
 | <img src="addons/telegram.svg" width="28" alt="Telegram"> | O [ícone oficial](https://telegram.org/tour/screenshots#logos) aparece quando o campo `addon` indica Telegram ou Telegram Videos. Aceita também Video, Vídeo e Vídeos, com ou sem espaço, hífen ou sublinhado. O selo de serviço é independente e só aparece quando a regra correspondente é atendida. |
 | <img src="marcas/qbittorrent.png" width="28" alt="qBittorrent"> | O campo `service` deve ser `qbittorrent`. O ícone identifica o serviço com ou sem cache. A [configuração do qBittorrent](https://aiostreams.org/guides/qbittorrent/) é opcional e requer uma instância com acesso aos arquivos. |
 | <img src="addons/fenixflix.png" width="28" alt="FenixFlix"> | O campo `addon` deve indicar FenixFlix, Fenix Flix ou Fenix-Flix. O ícone vem do [manifesto do addon](https://fenixflix.fenixhub.online/manifest.json). O template inclui o addon apenas no perfil PT-BR. |
 
-A atualização do pacote basta para os três ícones. Nenhuma das regras lê o nome do arquivo, ativa uma conta ou altera a pontuação. O template mantém o identificador e o caminho de sincronização originais.
+A atualização do pacote basta para esses ícones. Nenhuma das regras lê o nome do arquivo, ativa uma conta ou altera a pontuação. O template mantém o identificador e o caminho de sincronização originais.
 
 ## Cinema UI – Enhanced Version List
 

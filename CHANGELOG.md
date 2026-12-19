@@ -1,5 +1,11 @@
 # Prokyo | Cinema Badges
 
+## 1.0.5 (2026-12-19)
+
+- Added [Scrapist](https://github.com/Prokyro/aiostreams-selos/pull/1) for results whose addon name is `Scrapist`.
+- Added [NZBgeek](https://github.com/Prokyro/aiostreams-selos/pull/2) for matching addon or indexer names. Matching ignores case and accepts a single space, hyphen or underscore between NZB and Geek. The indexer takes priority over generic Newznab, Prowlarr and NZBHydra badges.
+- The pack now has 236 rules, including 67 for addons and indexers. All 234 existing rules keep their order. Each result shows at most one source icon. Service badges remain independent. No template changes are required.
+
 ## 1.0.4 (2026-12-15)
 
 - Added the [official Telegram icon](https://telegram.org/tour/screenshots#logos) for Telegram and Telegram Videos. It matches the addon name only, including common spacing, hyphen and accent variations.
