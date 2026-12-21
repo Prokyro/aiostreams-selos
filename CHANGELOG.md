@@ -1,5 +1,11 @@
 # Prokyo | Cinema Badges
 
+## 1.0.6 (2026-12-21)
+
+- Added the [NZBFinder source badge](https://github.com/Prokyro/aiostreams-selos/pull/3). It matches `NZBFinder`, `NZB Finder`, `NZB-Finder` and `NZB_Finder` in the addon or indexer name, regardless of capitalization.
+- When Newznab, Prowlarr or NZBHydra reports NZBFinder as the indexer, the NZBFinder icon takes the place of the generic source icon. The playback service can still appear separately. A filename alone cannot trigger this badge.
+- The pack now has 237 rules, including 68 for addons and indexers. All 236 previous rules retain their order. Update the pack without reimporting the template.
+
 ## 1.0.5 (2026-12-19)
 
 - Added [Scrapist](https://github.com/Prokyro/aiostreams-selos/pull/1) for results whose addon name is `Scrapist`.
