@@ -98,7 +98,7 @@ Se um arquivo trouxer `10bit` sem nenhuma tag HDR identificada, o selo 10BIT tam
 
 A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 68 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e os addons personalizados FenixFlix, Telegram Videos e Scrapist. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
 
-As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
+As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Os indexadores de Usenet compartilham a mesma moldura redonda com anel azul, com o símbolo de cada um no centro. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
 
 Para retirar a origem do título em um formatter personalizado, remova o bloco `{? · {addon.name}?}` do **Name Template** quando ele estiver presente. O AIOStreams fornece a origem ao selo independentemente do texto do formatter.
 
