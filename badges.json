@@ -978,7 +978,7 @@
       ],
       "group": "src",
       "color": "#FFE4C9",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/quality/remux-gold.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/remux.svg?v=5"
     },
     {
       "label": "Blu-ray Disc",
@@ -998,7 +998,7 @@
       ],
       "group": "src",
       "color": "#FFE4C9",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/quality/web-dl-green.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/web-dl.svg?v=5"
     },
     {
       "label": "WEBRIP",
@@ -1108,7 +1108,7 @@
       ],
       "group": "hdr",
       "color": "#FFE8AB",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/visual/hdr10.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hdr10.svg?v=5"
     },
     {
       "label": "HLG",
@@ -1145,7 +1145,7 @@
       "fields": [
         "visualTags"
       ],
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/visual/10bit.png",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/10bit.svg?v=5",
       "color": "#FFE8AB",
       "group": "hdr"
     },
@@ -1221,7 +1221,7 @@
       ],
       "group": "ed",
       "color": "#EEE9FA",
-      "image": "https://raw.githubusercontent.com/IaemTary/nuvio-badges/fb17a15cd292783326d72b0f38a8b373a2b1bf30/Edition/extended.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/extended.svg?v=5"
     },
     {
       "label": "ROADSHOW",
@@ -1412,7 +1412,7 @@
       ],
       "group": "ed",
       "color": "#EEE9FA",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/special-tags/theatrical-light-blue.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/theatrical.svg?v=5"
     },
     {
       "label": "REMASTERED",
@@ -1523,7 +1523,7 @@
       ],
       "group": "ch",
       "color": "#DFFAF4",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/channels/7-1.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/7-1.svg?v=5"
     },
     {
       "label": "5.1",
@@ -1533,7 +1533,7 @@
       ],
       "group": "ch",
       "color": "#DFFAF4",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/channels/5-1.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/5-1.svg?v=5"
     },
     {
       "label": "HEVC",
@@ -1542,7 +1542,7 @@
         "encode"
       ],
       "group": "enc",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/encoder/hevc.png",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hevc.svg?v=5",
       "color": "#E9F2FF"
     },
     {
@@ -1562,7 +1562,7 @@
         "encode"
       ],
       "group": "enc",
-      "image": "https://raw.githubusercontent.com/kingsizew/badges/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/encoder/avc.png",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/avc.svg?v=5",
       "color": "#E9F2FF"
     },
     {
