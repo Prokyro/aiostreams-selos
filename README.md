@@ -141,6 +141,7 @@ A atualização do pacote basta para esses ícones. Nenhuma das regras lê o nom
 - 4K Ultra HD, Blu-ray Disc, HDR, DTS:X, DTS-HD Master Audio, Dolby Atmos e Dolby TrueHD vêm da [coleção TaranVH/LOGOS](https://github.com/TaranVH/LOGOS/tree/c5b46e82c87d8ab731112835957aca3000d08da4). As imagens foram recortadas e algumas receberam tinta clara para o fundo escuro.
 - HDR10 usa a imagem de [Kingsize Fusion Badges](https://github.com/kingsizew/badges/tree/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/visual), com revisão fixa.
 - [AV1](https://aomedia.org/resources/logo/), [HDR10+](https://hdr10plus.org/), [Dolby Vision](https://commons.wikimedia.org/wiki/File:Dolby_Vision_2021_logo.svg), [Dolby Digital Plus](https://professional.dolby.com/globalassets/dolby-digital-plus/dolby-digital-plus-audio-coding-tech-paper.pdf), [IMAX](https://commons.wikimedia.org/wiki/File:IMAX_blue_logo.svg) e [The Criterion Collection](https://commons.wikimedia.org/wiki/File:The_Criterion_Collection_logo_and_wordmark.svg).
+- HDTV, DVDRIP e HDRIP seguem o estilo do WEBRIP. CAM, TS, TC e SCR aparecem em vermelho, como aviso de cópia gravada no cinema, tirada do rolo ou de divulgação. Todos usam o campo `quality` do AIOStreams.
 
 As marcas identificam os serviços, formatos e coleções que o aplicativo detecta.
 
