@@ -1081,7 +1081,7 @@
     },
     {
       "label": "AI",
-      "match": "\\bai[ ._-]?(?:enhanc|upscal|uprez|remaster|re[ ._-]?grad)",
+      "match": "(?:^|[^a-z0-9])ai[ ._-]?(?:enhanc|upscal|uprez|remaster|re[ ._-]?grad)",
       "fields": [
         "filename"
       ],
