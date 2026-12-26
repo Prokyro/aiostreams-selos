@@ -194,7 +194,8 @@
 }
 [data-ui="version-badges"] img[src$="/audio-br.svg"],
 [data-ui="version-badges"] img[src$="/subs-br.svg"],
-[data-ui="version-badges"] img[src$="/full-hd-sony.svg"] {
+[data-ui="version-badges"] img[src$="/full-hd-sony.svg"],
+[data-ui="version-badges"] img[src$="/full-hd-sony.png"] {
   height: 1.55rem;
 }
 [data-ui="version-playing"] {
