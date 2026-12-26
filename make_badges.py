@@ -19,7 +19,9 @@ FINISHES = {
     "audio": ("#3E615C", "#203531", "#DBF6F0"),
     "ch": ("#3E615C", "#203531", "#DBF6F0"),
     "ed": ("#62566D", "#2B2534", "#EDE5F4"),
+    "warning": ("#FF6B5E", "#B3261E", "#FFFFFF"),
 }
+WARNINGS = {"CAM", "TS", "TC", "SCR"}
 
 
 def number(value):
@@ -80,7 +82,8 @@ def main():
             relative = urlsplit(badge["image"]).path.split("/main/", 1)[-1]
             if not relative.startswith("selos/") or not relative.endswith(".svg"):
                 continue
-            svg = badge_svg(badge["label"], badge.get("group"), glyphs, cmap)
+            group = "warning" if badge["label"] in WARNINGS else badge.get("group")
+            svg = badge_svg(badge["label"], group, glyphs, cmap)
             (ROOT / relative).write_text(svg, encoding="utf-8", newline="\n")
 
 

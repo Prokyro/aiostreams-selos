@@ -137,6 +137,7 @@ A atualização do pacote basta para esses ícones. Nenhuma das regras lê o nom
 
 ## Origem das marcas
 
+- HDTV, DVDRIP e HDRIP seguem o estilo do WEBRIP. CAM, TS, TC e SCR aparecem em vermelho, como aviso de cópia gravada no cinema, tirada do rolo ou de divulgação. Todos usam o campo `quality` do AIOStreams.
 - REMUX, WEB-DL verde, HEVC, H.264 (AVC), 7.1, 5.1, THEATRICAL (THTR) e 10bit usam as imagens de [Kingsize Fusion Badges](https://github.com/kingsizew/badges/tree/fdd3479bacf2232e431acda4b59b2858b509d2df). EXTENDED usa a imagem de [IaemTary/nuvio-badges](https://github.com/IaemTary/nuvio-badges/tree/fb17a15cd292783326d72b0f38a8b373a2b1bf30). 1080p usa o [SVG Full HD 1080 da Sony](https://commons.wikimedia.org/wiki/File:Full_HD_1080_logo_(Sony).svg).
 - 4K Ultra HD, Blu-ray Disc, HDR, DTS:X, DTS-HD Master Audio, Dolby Atmos e Dolby TrueHD vêm da [coleção TaranVH/LOGOS](https://github.com/TaranVH/LOGOS/tree/c5b46e82c87d8ab731112835957aca3000d08da4). As imagens foram recortadas e algumas receberam tinta clara para o fundo escuro.
 - HDR10 usa a imagem de [Kingsize Fusion Badges](https://github.com/kingsizew/badges/tree/fdd3479bacf2232e431acda4b59b2858b509d2df/badge-images/visual), com revisão fixa.
