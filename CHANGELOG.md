@@ -1,5 +1,16 @@
 # Prokyo | Cinema Badges
 
+## 1.0.7 (2026-12-26)
+
+- Added [NinjaCentral](https://github.com/Prokyro/aiostreams-selos/pull/4) and support for the [DrunkenSlug alias](https://github.com/Prokyro/aiostreams-selos/pull/5) `DS`. Only the indexer field accepts `DS`. The full name works in both addon and indexer fields.
+- Updated the [AmigosShare and Oldtoons icons](https://github.com/Prokyro/aiostreams-selos/pull/7) and trimmed the transparent margin around Oldtoons.
+- Added [1440p](https://github.com/Prokyro/aiostreams-selos/pull/10) and [seven video source badges](https://github.com/Prokyro/aiostreams-selos/pull/8). HDTV, DVDRIP and HDRIP use the reported quality. CAM, TS, TC and SCR appear in red.
+- Reduced [false edition and PACK matches](https://github.com/Prokyro/aiostreams-selos/pull/12) for movie titles, individual episodes and full discs such as `COMPLETE.4K.UHD.BLURAY`. Complete DVDRip and BDRip releases still qualify.
+- Added [AI and UPSCALED](https://github.com/Prokyro/aiostreams-selos/pull/13). A complete processing term such as `AI.Enhanced` in the filename takes priority over the Upscaled visual tag. A standalone `AI` is insufficient.
+- Moved the [remaining ten externally hosted badges](https://github.com/Prokyro/aiostreams-selos/pull/9) into this repository. The pack now has 249 rules, including 70 for addons and indexers. No template reimport is needed.
+
+Thanks to [diogovbs](https://github.com/diogovbs) for these contributions.
+
 ## 1.0.6 (2026-12-21)
 
 - Added the [NZBFinder source badge](https://github.com/Prokyro/aiostreams-selos/pull/3). It matches `NZBFinder`, `NZB Finder`, `NZB-Finder` and `NZB_Finder` in the addon or indexer name, regardless of capitalization.

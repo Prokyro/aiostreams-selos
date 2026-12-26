@@ -1161,7 +1161,7 @@
     },
     {
       "label": "AI",
-      "match": "(?:^|[^a-z0-9])ai[ ._-]?(?:enhanc|upscal|uprez|remaster|re[ ._-]?grad)",
+      "match": "(?:^|[^a-z0-9])ai[ ._-]?(?:enhanc(?:e|ed|ement|ing)|upscal(?:e|ed|ing)|uprez(?:zed)?|remaster(?:ed|ing)?|re[ ._-]?grad(?:e|ed|ing))(?![a-z0-9])",
       "fields": [
         "filename"
       ],
@@ -1487,7 +1487,7 @@
     },
     {
       "label": "PACK",
-      "match": "\\bS\\d{1,2}\\b(?![ ._-]*(?:E|EP|Episode)[ ._-]?\\d|[ ._]+-[ ._]+\\d{1,3}\\b)|\\bcomplete[ ._-]+(?:series|seasons?|collection|saga|trilogy)\\b|\\b(?:series|seasons?|collection|saga|trilogy)[ ._-]+complete\\b|^.*\\bcomplete\\b(?![ ._-]*(?:(?:uhd|pal|ntsc)[ ._-]*)?(?:blu[ ._-]?ray|bd(?:25|50|66|100)?|dvd[r59]?)(?![a-z0-9]))(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d))|^.*\\bintegrale?\\b(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d))",
+      "match": "\\bS\\d{1,2}\\b(?![ ._-]*(?:E|EP|Episode)[ ._-]?\\d|[ ._]+-[ ._]+\\d{1,3}\\b)|\\bcomplete[ ._-]+(?:series|seasons?|collection|saga|trilogy)\\b|\\b(?:series|seasons?|collection|saga|trilogy)[ ._-]+complete\\b|^.*\\bcomplete\\b(?![ ._-]*(?:(?:4k|2160p|uhd|pal|ntsc)[ ._-]*)*(?:blu[ ._-]?ray|bd(?:25|50|66|100)?|dvd[r59]?)(?![a-z0-9]))(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]*(?:EP?|Episode)[ ._-]?\\d))|^.*\\bintegrale?\\b(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]*(?:EP?|Episode)[ ._-]?\\d))",
       "fields": [
         "filename",
         "folderName"
@@ -1695,9 +1695,18 @@
     },
     {
       "label": "DrunkenSlug",
-      "match": "^(?:DrunkenSlug|DS)$",
+      "match": "^DrunkenSlug$",
       "fields": [
         "addon",
+        "indexer"
+      ],
+      "group": "aiostreams-selos-addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/drunkenslug.png"
+    },
+    {
+      "label": "DrunkenSlug",
+      "match": "^DS$",
+      "fields": [
         "indexer"
       ],
       "group": "aiostreams-selos-addon",
@@ -1721,7 +1730,7 @@
         "indexer"
       ],
       "group": "aiostreams-selos-addon",
-      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/amigosshare.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/amigosshare.png?v=107"
     },
     {
       "label": "AnimeZ",
@@ -1771,7 +1780,7 @@
         "indexer"
       ],
       "group": "aiostreams-selos-addon",
-      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/oldtoons.png"
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/oldtoons.svg"
     },
     {
       "label": "ExoticaZ",

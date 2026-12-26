@@ -39,11 +39,15 @@ Sample.mkv
 
 [Formatter JSON](formatters/Prokyo-Cinema-Text.json) · [Formatter changelog](formatters/CHANGELOG.md)
 
-## Prokyo | Cinema Badges · 1.0.6
+## Prokyo | Cinema Badges · 1.0.7
 
-**English** · [NZBFinder](https://github.com/Prokyro/aiostreams-selos/pull/3) appears when the addon or indexer is named `NZBFinder`, `NZB Finder`, `NZB-Finder` or `NZB_Finder`, regardless of case. If Newznab, Prowlarr or NZBHydra reports NZBFinder as the indexer, you see the NZBFinder icon instead of the generic source icon. The playback service keeps its own badge. A filename alone cannot trigger the icon. Updating the badge pack is enough.
+**English** · This update adds NinjaCentral, 1440p, seven video source badges and separate indicators for AI processing and upscaling. It refreshes AmigosShare and Oldtoons and reduces false edition and PACK matches. The pack now hosts all its images. If your pack is linked, it updates automatically.
 
-**Português** · Quando o addon ou indexador informa NZBFinder, o mascote aparece no lugar do ícone genérico de Newznab, Prowlarr ou NZBHydra. O selo do serviço de reprodução continua independente. O nome do arquivo sozinho não ativa o ícone. Basta atualizar o pacote de selos.
+**Português** · A versão inclui NinjaCentral, 1440p, sete selos de fonte de vídeo e novos ícones para AmigosShare e Oldtoons. As regras de edição e de PACK evitam confundir títulos, episódios avulsos e discos completos com coleções. O pacote vinculado atualiza automaticamente.
+
+- **AI** aparece quando o nome do arquivo indica processamento, como em `AI.Enhanced` ou `AI.Upscaled`. A sigla sozinha não ativa o selo.
+- **UPSCALED** aparece quando o AIOStreams informa `Upscaled` em `visualTags` e o selo AI não foi acionado. Os dois selos se baseiam nos dados da versão, sem analisar o vídeo.
+- **PACK** mantém `S01-05` como possível intervalo de temporadas. `S01 EP01` e `COMPLETE.4K.UHD.BLURAY` sozinhos não ativam o selo.
 
 ## Como ler os selos
 
@@ -96,15 +100,15 @@ Se um arquivo trouxer `10bit` sem nenhuma tag HDR identificada, o selo 10BIT tam
 
 ## Origem de cada versão
 
-A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 69 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e os addons personalizados FenixFlix, Telegram Videos e Scrapist. As regras consultam o campo `addon`. Os indexadores também podem ser reconhecidos por `indexer`, e o grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
+A linha segue a ordem **idioma → resolução → fonte do vídeo → HDR/SDR e 10BIT → AI ou UPSCALED → edição → formato de áudio → canais → codec de vídeo → addon → serviço**. As 70 regras de origem cobrem a seção **Streams** do mercado, indexadores Torznab/Newznab e os addons personalizados FenixFlix, Telegram Videos e Scrapist. As regras usam `addon` ou `indexer`. O grupo exibe uma única origem por versão. O nome personalizado `STorz` usa o selo de StremThru Torz.
 
 As imagens vêm dos cartões do mercado, dos sites dos projetos e dos próprios indexadores. Curupira, CapybaraBR e Samaritano usam o símbolo da marca. Peerflix usa o ícone atual da página de configuração. Library, Xtream, Torznab, TorrentGalaxy e WebStreamr usam pictogramas do [Lucide](https://lucide.dev/) com a [licença incluída](addons/LICENSE-lucide.txt).
 
 Para retirar a origem do título em um formatter personalizado, remova o bloco `{? · {addon.name}?}` do **Name Template** quando ele estiver presente. O AIOStreams fornece a origem ao selo independentemente do texto do formatter.
 
-O pacote tem 238 regras de selos. Os 19 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/3c17e08fb8c8d28d17bb68ec544897b9c072c5e7/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
+O pacote tem 249 regras de selos. Os 19 serviços usam as imagens da [aba Serviços do AIOStreams](https://github.com/Viren070/AIOStreams/blob/3c17e08fb8c8d28d17bb68ec544897b9c072c5e7/packages/frontend/src/lib/services.ts). O ícone de jornal do NNTP vem da [definição atualizada do serviço](https://github.com/Viren070/AIOStreams/blob/d5becebe9d7f299404f69c99243f4a8c70d422c2/packages/frontend/src/lib/services.ts).
 
-### Scrapist, NZBgeek, NZBFinder, NinjaCentral, Telegram, qBittorrent e FenixFlix
+### Scrapist, NZBgeek, NZBFinder, NinjaCentral, DrunkenSlug, Telegram, qBittorrent e FenixFlix
 
 | Ícone | Identificação no AIOStreams |
 |---|---|
@@ -112,6 +116,7 @@ O pacote tem 238 regras de selos. Os 19 serviços usam as imagens da [aba Servi�
 | <img src="addons/nzbgeek.png" width="28" alt="NZBgeek"> | O [mascote do NZBgeek](https://nzbgeek.info/apple-touch-icon.png) identifica `NZBgeek`, `NZB Geek`, `NZB-Geek` e `NZB_Geek` em `addon` ou `indexer`. A regra tem prioridade sobre as de Newznab, Prowlarr e NZBHydra. |
 | <img src="addons/nzbfinder.png" width="28" alt="NZBFinder"> | O [mascote do NZBFinder](https://nzbfinder.ws/img/appicons/android-chrome-512x512.png) identifica `NZBFinder`, `NZB Finder`, `NZB-Finder` e `NZB_Finder` em `addon` ou `indexer`. A regra tem prioridade sobre as de Newznab, Prowlarr e NZBHydra. |
 | <img src="addons/ninjacentral.png" width="28" alt="NinjaCentral"> | O [mascote do NinjaCentral](https://ninjacentral.co.za/templates/ninja/images/NC_Logo.png) identifica `NinjaCentral`, `Ninja Central`, `Ninja-Central` e `Ninja_Central` em `addon` ou `indexer`. A regra tem prioridade sobre as de Newznab, Prowlarr e NZBHydra. |
+| <img src="addons/drunkenslug.png" width="28" alt="DrunkenSlug"> | O nome completo `DrunkenSlug` funciona em `addon` e `indexer`. Apenas `indexer` aceita a sigla `DS`. |
 | <img src="addons/telegram.svg" width="28" alt="Telegram"> | O [ícone oficial](https://telegram.org/tour/screenshots#logos) aparece quando o campo `addon` indica Telegram ou Telegram Videos. Aceita também Video, Vídeo e Vídeos, com ou sem espaço, hífen ou sublinhado. O selo de serviço é independente e só aparece quando a regra correspondente é atendida. |
 | <img src="marcas/qbittorrent.png" width="28" alt="qBittorrent"> | O campo `service` deve ser `qbittorrent`. O ícone identifica o serviço com ou sem cache. A [configuração do qBittorrent](https://aiostreams.org/guides/qbittorrent/) é opcional e requer uma instância com acesso aos arquivos. |
 | <img src="addons/fenixflix.png" width="28" alt="FenixFlix"> | O campo `addon` deve indicar FenixFlix, Fenix Flix ou Fenix-Flix. O ícone vem do [manifesto do addon](https://fenixflix.fenixhub.online/manifest.json). O template inclui o addon apenas no perfil PT-BR. |
@@ -138,6 +143,7 @@ A atualização do pacote basta para esses ícones. Nenhuma das regras lê o nom
 
 ## Origem das marcas
 
+- Os ícones de [AmigosShare e Oldtoons](https://github.com/Prokyro/aiostreams-selos/pull/7) foram enviados por [diogovbs](https://github.com/diogovbs). O arquivo `addons/oldtoons.svg` incorpora o PNG original e reduz a margem transparente com `viewBox`.
 - REMUX, WEB-DL, HEVC, H.264 (AVC), 7.1, 5.1, HDR10 e 10bit são desenhos do próprio pacote, inspirados nos selos de [Kingsize Fusion Badges](https://github.com/kingsizew/badges). As letras usam a fonte [Inter](https://rsms.me/inter/), e os ícones de WEB-DL, HEVC, H.264, 7.1 e 5.1 partem do [Lucide](https://lucide.dev/), com a [licença incluída](addons/LICENSE-lucide.txt). EXTENDED e THEATRICAL usam o mesmo estilo dos outros selos de edição. 1080p usa o [SVG Full HD 1080 da Sony](https://commons.wikimedia.org/wiki/File:Full_HD_1080_logo_(Sony).svg).
 - 4K Ultra HD, Blu-ray Disc, HDR, DTS:X, DTS-HD Master Audio, Dolby Atmos e Dolby TrueHD vêm da [coleção TaranVH/LOGOS](https://github.com/TaranVH/LOGOS/tree/c5b46e82c87d8ab731112835957aca3000d08da4). As imagens foram recortadas e algumas receberam tinta clara para o fundo escuro.
 - Todas as imagens dos selos ficam neste repositório. `python tools/check_images.py` confirma isso e avisa se faltar algum arquivo.
