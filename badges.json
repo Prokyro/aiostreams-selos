@@ -1080,6 +1080,26 @@
       "group": "hdr"
     },
     {
+      "label": "AI",
+      "match": "(?:^|[^a-z0-9])ai[ ._-]?(?:enhanc|upscal|uprez|remaster|re[ ._-]?grad)",
+      "fields": [
+        "filename"
+      ],
+      "group": "ai",
+      "color": "#FFFFFF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/ai.svg?v=5"
+    },
+    {
+      "label": "UPSCALED",
+      "match": "^Upscaled$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "ai",
+      "color": "#FFFFFF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/upscaled.svg?v=5"
+    },
+    {
       "label": "IMAX",
       "match": "\\bimax\\b",
       "fields": [
