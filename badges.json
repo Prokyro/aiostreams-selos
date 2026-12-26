@@ -1564,6 +1564,16 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/nzbfinder.png"
     },
     {
+      "label": "NinjaCentral",
+      "match": "^Ninja[ _-]?Central$",
+      "fields": [
+        "addon",
+        "indexer"
+      ],
+      "group": "aiostreams-selos-addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/ninjacentral.png"
+    },
+    {
       "label": "NzbNest",
       "match": "^NzbNest$",
       "fields": [
