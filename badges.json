@@ -1011,6 +1011,76 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/webrip.svg?v=5"
     },
     {
+      "label": "HDTV",
+      "match": "^HDTV$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/hdtv.svg?v=5"
+    },
+    {
+      "label": "DVDRIP",
+      "match": "^DVD-?Rip$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/dvdrip.svg?v=5"
+    },
+    {
+      "label": "HDRIP",
+      "match": "^(?:HC )?HD-?Rip$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/hdrip.svg?v=5"
+    },
+    {
+      "label": "CAM",
+      "match": "^CAM$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFFFFF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/cam.svg?v=5"
+    },
+    {
+      "label": "TS",
+      "match": "^TS$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFFFFF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/ts.svg?v=5"
+    },
+    {
+      "label": "TC",
+      "match": "^TC$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFFFFF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/tc.svg?v=5"
+    },
+    {
+      "label": "SCR",
+      "match": "^SCR$",
+      "fields": [
+        "quality"
+      ],
+      "group": "src",
+      "color": "#FFFFFF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/scr.svg?v=5"
+    },
+    {
       "label": "Dolby Vision",
       "match": "\\b(?:DV|DoVi|Dolby[ ._-]*Vision)\\b",
       "fields": [
