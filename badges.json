@@ -1595,7 +1595,7 @@
     },
     {
       "label": "DrunkenSlug",
-      "match": "^DrunkenSlug$",
+      "match": "^(?:DrunkenSlug|DS)$",
       "fields": [
         "addon",
         "indexer"
