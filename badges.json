@@ -931,6 +931,16 @@
       "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/uhd.png?v=5"
     },
     {
+      "label": "1440",
+      "match": "^1440p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "res",
+      "color": "#F4F7FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/1440.svg?v=5"
+    },
+    {
       "label": "1080",
       "match": "^1080p$",
       "fields": [
