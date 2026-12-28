@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.3 (2026-12-28)
+
+- **Cinema Text** is now the default layout. Choose **Compact with badges** during import to keep the compact view. Existing badge links stay in place.
+- The **Brazilian Portuguese** profile checks audio and subtitles separately. It uses track details when available and combines filename and folder clues when they are missing. A subtitle tag alone no longer implies Portuguese audio. Forced subtitles alone do not qualify as full subtitles.
+- The PT-BR profile no longer penalizes release groups. Its [three filter lists](https://github.com/Prokyro/aiostreams-selos/tree/main/listas/pt-br) are also available separately. The other 45 profiles retain their previous expressions and regex patterns.
+- The template now installs STorz, Comet and Meteor. FenixFlix and its catalog entries have been removed. Enable **Keep installed addons** to preserve your own addons.
+
 ## 1.2.2 (2026-12-19)
 
 - Choose **Compact with badges** or **Cinema Text** during import. Compact keeps the previous layout. Link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) separately for icons.

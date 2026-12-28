@@ -1,0 +1,26 @@
+[
+  {
+    "expression": "/* Dublado PT - em cache */ cached(rseMatched(streams, 'Audio PT confirmado', 'Audio PT indicado'))",
+    "enabled": true
+  },
+  {
+    "expression": "/* Dublado PT - sem cache */ rseMatched(streams, 'Audio PT confirmado', 'Audio PT indicado')",
+    "enabled": true
+  },
+  {
+    "expression": "/* Legendado PT - em cache */ cached(rseMatched(streams, 'Legenda PT confirmada', 'Legenda PT indicada'))",
+    "enabled": true
+  },
+  {
+    "expression": "/* Legendado PT - sem cache */ rseMatched(streams, 'Legenda PT confirmada', 'Legenda PT indicada')",
+    "enabled": true
+  },
+  {
+    "expression": "/* Outras opcoes por qualidade - em cache */ cached(streams)",
+    "enabled": true
+  },
+  {
+    "expression": "/* Outras opcoes por qualidade - sem cache */ streams",
+    "enabled": true
+  }
+]
