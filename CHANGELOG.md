@@ -1,5 +1,11 @@
 # Prokyo | Cinema Badges
 
+## 1.0.8 (2026-12-29)
+
+- All 19 playback service badges now match the exact ID in the AIOStreams `service` field. The icon appears whether the result is cached, uncached or has an unknown cache status.
+- If the service ID is missing or unrecognized, the service icon stays hidden. Source badges still work independently.
+- The pack keeps all 249 rules in the same order. No template update or reimport is required.
+
 ## 1.0.7 (2026-12-26)
 
 - Added [NinjaCentral](https://github.com/Prokyro/aiostreams-selos/pull/4) and support for the [DrunkenSlug alias](https://github.com/Prokyro/aiostreams-selos/pull/5) `DS`. Only the indexer field accepts `DS`. The full name works in both addon and indexer fields.

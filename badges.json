@@ -2268,9 +2268,9 @@
     },
     {
       "label": "Real-Debrid",
-      "match": "^Ready RD$",
+      "match": "^realdebrid$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2278,9 +2278,9 @@
     },
     {
       "label": "TorBox",
-      "match": "^Ready TB$",
+      "match": "^torbox$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2288,9 +2288,9 @@
     },
     {
       "label": "AllDebrid",
-      "match": "^Ready AD$",
+      "match": "^alldebrid$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2298,9 +2298,9 @@
     },
     {
       "label": "Easynews",
-      "match": "^Ready EN$",
+      "match": "^easynews$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2308,9 +2308,9 @@
     },
     {
       "label": "Premiumize",
-      "match": "^Ready PM$",
+      "match": "^premiumize$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2318,9 +2318,9 @@
     },
     {
       "label": "Debrid-Link",
-      "match": "^Ready DL$",
+      "match": "^debridlink$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2328,9 +2328,9 @@
     },
     {
       "label": "NNTP",
-      "match": "^SNNTP$",
+      "match": "^nntp$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2338,9 +2338,9 @@
     },
     {
       "label": "NzbDAV",
-      "match": "^NZD$",
+      "match": "^nzbdav$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2348,9 +2348,9 @@
     },
     {
       "label": "AltMount",
-      "match": "^ALT$",
+      "match": "^altmount$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2358,9 +2358,9 @@
     },
     {
       "label": "Offcloud",
-      "match": "^Ready OC$",
+      "match": "^offcloud$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2368,9 +2368,9 @@
     },
     {
       "label": "put.io",
-      "match": "^Ready PUT$",
+      "match": "^putio$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2378,9 +2378,9 @@
     },
     {
       "label": "EasyDebrid",
-      "match": "^Ready ED$",
+      "match": "^easydebrid$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2388,9 +2388,9 @@
     },
     {
       "label": "Debrider",
-      "match": "^Ready DBR$",
+      "match": "^debrider$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2398,9 +2398,9 @@
     },
     {
       "label": "PikPak",
-      "match": "^Ready PK$",
+      "match": "^pikpak$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2408,9 +2408,9 @@
     },
     {
       "label": "Seedr",
-      "match": "^Ready SEEDR$",
+      "match": "^seedr$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2418,9 +2418,9 @@
     },
     {
       "label": "StremThru Newz",
-      "match": "^STNEWZ$",
+      "match": "^stremthru_newz$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2428,9 +2428,9 @@
     },
     {
       "label": "AIOStreams",
-      "match": "^AIO$",
+      "match": "^aiostreams$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",
@@ -2438,9 +2438,9 @@
     },
     {
       "label": "Torrin",
-      "match": "^Ready TORRIN$",
+      "match": "^torrin$",
       "fields": [
-        "rseMatched"
+        "service"
       ],
       "group": "aiostreams-selos-services",
       "color": "#F0F4F9",

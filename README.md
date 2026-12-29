@@ -39,11 +39,13 @@ Sample.mkv
 
 [Formatter JSON](formatters/Prokyo-Cinema-Text.json) · [Formatter changelog](formatters/CHANGELOG.md)
 
-## Prokyo | Cinema Badges · 1.0.7
+## Prokyo | Cinema Badges · 1.0.8
 
-**English** · This update adds NinjaCentral, 1440p, seven video source badges and separate indicators for AI processing and upscaling. It refreshes AmigosShare and Oldtoons and reduces false edition and PACK matches. The pack now hosts all its images. If your pack is linked, it updates automatically.
+**English** · All 19 service badges use the exact ID in `service`. For example, the TorBox icon appears for cached and uncached results and when cache status is unknown. It identifies the playback service. If AIOStreams omits the ID or the pack does not recognize it, the service icon stays hidden. Linked packs update automatically without a template reimport.
 
-**Português** · A versão inclui NinjaCentral, 1440p, sete selos de fonte de vídeo e novos ícones para AmigosShare e Oldtoons. As regras de edição e de PACK evitam confundir títulos, episódios avulsos e discos completos com coleções. O pacote vinculado atualiza automaticamente.
+**Português** · Os 19 selos de serviço usam o identificador exato do campo `service`. O ícone do TorBox, por exemplo, aparece com cache, sem cache e quando o estado do cache é desconhecido. Ele identifica o serviço de reprodução. Se o identificador estiver ausente ou o pacote não o reconhecer, o selo de serviço fica oculto. O pacote vinculado atualiza automaticamente, sem precisar reimportar o template.
+
+### Outros selos
 
 - **AI** aparece quando o nome do arquivo indica processamento, como em `AI.Enhanced` ou `AI.Upscaled`. A sigla sozinha não ativa o selo.
 - **UPSCALED** aparece quando o AIOStreams informa `Upscaled` em `visualTags` e o selo AI não foi acionado. Os dois selos se baseiam nos dados da versão, sem analisar o vídeo.
