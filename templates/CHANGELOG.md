@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.4 (2026-12-29)
+
+- **Stream layout** is required. Choose **Cinema Text** or **Compact with badges**. The new field starts blank and can remember your choice on later imports.
+- Smaller ranked expressions and PT-BR regex patterns reduce the size of the configuration when saving. All 46 language profiles keep their quality scores. The PT-BR profile now has 51 patterns, 183 ranked expressions and 6 preferences.
+- Removed 19 zero-score expressions. Use [Cinema Badges 1.0.8](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) or later for service icons in the compact layout.
+- In PT-BR, an Audio Tracks folder listing languages no longer implies that the video has Portuguese audio. For MESC episodes in an Eng/Jp Dub folder, HDR or SDR alone no longer implies Portuguese subtitles. The MESC check requires the folder name.
+
 ## 1.2.3 (2026-12-28)
 
 - **Cinema Text** is now the default layout. Choose **Compact with badges** during import to keep the compact view. Existing badge links stay in place.

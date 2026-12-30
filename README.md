@@ -1,8 +1,8 @@
 # Prokyo | AIO · Cinema Badges · Cinema Text
 
-**Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) **1.2.3** e escolha o idioma. Em **Exibição das versões**, o **Cinema Text** mostra os detalhes em texto por padrão. Você também pode escolher **Compacto com selos**. Para usar os ícones do modo compacto, vincule [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) em **Configurações → Reprodução → Versões → Selos**.
+**Português** · Importe [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) **1.2.4** e escolha o idioma. Em **Exibição das versões**, escolha **Cinema Text** para ver os detalhes em texto ou **Compacto com selos**. A escolha é obrigatória e começa em branco na primeira importação da versão 1.2.4. Para usar os ícones do modo compacto, vincule [Cinema Badges 1.0.8+](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) em **Configurações → Reprodução → Versões → Selos**.
 
-**English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) **1.2.3** and choose a language. Under **Stream layout**, **Cinema Text** shows full details by default. You can also choose **Compact with badges**. For icons in the compact layout, link [Cinema Badges](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**.
+**English** · Import [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) **1.2.4** and choose a language. Under **Stream layout**, choose **Cinema Text** for full details or **Compact with badges**. This required field starts blank the first time you import version 1.2.4. For icons in the compact layout, link [Cinema Badges 1.0.8+](https://community.aiostreams.org/i/byefpf2tvs/prokyo-cinema-badges) under **Settings → Playback → Versions → Badges**.
 
 [Template JSON](templates/Prokyo-AIO-BR.json) · [Listas PT-BR](listas/pt-br/README.md) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
 
@@ -24,9 +24,9 @@ Save your configuration and fetch fresh versions in the app. The nine resolution
 
 ## Cinema Text
 
-**Português** · O template 1.2.3 inclui o Cinema Text 1.0.0. Para usar no Nuvio ou em outro cliente sem selos, escolha **Cinema Text** durante a importação. Para mudar apenas a exibição de um perfil existente, abra **Formatter → Change → Community**, escolha [Prokyo | Cinema Text](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) e salve. Se reaplicar o template, confira o formato antes de salvar. Os pacotes de selos já vinculados continuam ativos até você desativá-los no app.
+**Português** · O template 1.2.4 inclui o Cinema Text 1.0.0. Para usar no Nuvio ou em outro cliente sem selos, escolha **Cinema Text** durante a importação. Para mudar apenas a exibição de um perfil existente, abra **Formatter → Change → Community**, escolha [Prokyo | Cinema Text](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) e salve. Se reaplicar o template, confira o formato antes de salvar. Os pacotes de selos já vinculados continuam ativos até você desativá-los no app.
 
-**English** · Template 1.2.3 includes Cinema Text 1.0.0. For Nuvio or any client without badges, choose **Cinema Text** during import. To change only the display on an existing profile, open **Formatter → Change → Community**, select [Prokyo | Cinema Text](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) and save. If you reapply the template, check the layout before saving. Linked badge packs stay active until you disable them in the app.
+**English** · Template 1.2.4 includes Cinema Text 1.0.0. For Nuvio or any client without badges, choose **Cinema Text** during import. To change only the display on an existing profile, open **Formatter → Change → Community**, select [Prokyo | Cinema Text](https://community.aiostreams.org/i/3j05zksmsd/prokyo-cinema-text) and save. If you reapply the template, check the layout before saving. Linked badge packs stay active until you disable them in the app.
 
 ```text
 🔊 EN · 4K · WEB-DL · DV · HEVC
@@ -72,11 +72,11 @@ Nos novos perfis, a faixa escolhida determina a pontuação de áudio, o formato
 
 [Lista dos 46 idiomas e códigos](tools/languages.json) · [Documentação do AIOStreams](https://aiostreams.org/reference/version-badges/)
 
-## Prokyo | AIO · 1.2.3
+## Prokyo | AIO · 1.2.4
 
-Both layouts use the same 46 language profiles, scoring, quick filters and addon settings. To switch languages, reapply the template and review the changes before saving.
+The wizard can remember your layout on subsequent imports. Both layouts use the same 46 language profiles, scoring, quick filters and addon settings. To switch languages, reapply the template and review the changes before saving.
 
-Os dois formatos usam os mesmos 46 perfis de idioma, pontuação, filtros rápidos e configurações de addons. Para trocar de idioma, reaplique o template e revise as alterações antes de salvar.
+O assistente pode lembrar sua escolha nas próximas importações. Os dois formatos usam os mesmos 46 perfis de idioma, pontuação, filtros rápidos e configurações de addons. Para trocar de idioma, reaplique o template e revise as alterações antes de salvar.
 
 **Manter addons já instalados** is off by default. Enable it to keep your installed addons, catalog settings, groups, fetching strategy and other addon-specific settings. Check the service selection separately. Your saved language takes precedence over the initial selection when the wizard has a valid saved choice.
 

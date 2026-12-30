@@ -1,5 +1,11 @@
 # Listas PT-BR do Prokyo | AIO
 
+## 1.2.4 (2026-12-29)
+
+- Os 51 padrões e as 183 expressões de classificação ocupam menos espaço. As 6 preferências e a pontuação de qualidade foram mantidas.
+- Removemos 19 expressões de pontuação zero. Os ícones dos serviços usam o campo `service` no Cinema Badges 1.0.8 ou superior.
+- Uma pasta no formato `Audio Tracks (...)` sozinha deixa de indicar áudio em português no vídeo. Em episódios MESC com `Eng/Jp Dub` na pasta, o formato HDR ou SDR sozinho deixa de indicar legenda em português. Essa verificação depende da pasta. As regras do TRiX permanecem iguais.
+
 ## 1.2.3 (2026-12-28)
 
 - Primeira publicação das três listas do perfil Português (Brasil) como arquivos separados.
