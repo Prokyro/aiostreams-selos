@@ -8,11 +8,15 @@
 
 ## Quick Filters by Resolution 1.0.2
 
-**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). Os 11 filtros funcionam sem template ou expressões extras em apps com suporte ao campo `type`, disponível na [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Em versões anteriores, os nove filtros de resolução continuam funcionando.
+**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, cole o [link direto do pacote no GitHub](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/filtros-resolucao.json) para receber a 1.0.2. Se a [Community](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) ainda mostrar 1.0.1, o link dela continua entregando a versão anterior. Use apenas um dos links para evitar botões duplicados.
+
+Os 11 filtros funcionam sem template ou expressões extras em apps com suporte ao campo `type`, disponível na [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Em versões anteriores, os nove filtros de resolução continuam funcionando.
 
 **Debrid** identifica `debrid` e **Usenet** identifica `usenet` e `stremio-usenet`, com ou sem cache. Os dois filtros separam os resultados mesmo quando vêm do mesmo serviço, como TorBox ou AIOStreams. Links HTTP e P2P diretos continuam em **Todos** e na resolução detectada. Se o pacote já estiver vinculado, a atualização é automática e pode levar algumas horas. As duas expressões antigas podem permanecer no perfil.
 
-**English** · In **Settings → Playback → Versions → Quick filters**, link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). All 11 filters work without a template or extra expressions in apps that support the `type` field, including [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Older apps keep all nine resolution filters.
+**English** · In **Settings → Playback → Versions → Quick filters**, paste the [direct GitHub link](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/filtros-resolucao.json) to get 1.0.2. If the [Community page](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) still shows 1.0.1, its link serves the previous version. Use only one link to avoid duplicate buttons.
+
+All 11 filters work without a template or extra expressions in apps that support the `type` field, including [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Older apps keep all nine resolution filters.
 
 **Debrid** matches `debrid`. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results, even when the same service, such as TorBox or AIOStreams, provides both types. Direct HTTP and P2P results remain available under **All** and their detected resolution. Linked packs update automatically and may take a few hours to refresh. The two old expressions can stay in your profile.
 
