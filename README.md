@@ -8,17 +8,21 @@
 
 ## Quick Filters by Resolution 1.0.2
 
-**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, cole o [link direto do pacote no GitHub](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/filtros-resolucao.json) para receber a 1.0.2. Se a [Community](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) ainda mostrar 1.0.1, o link dela continua entregando a versão anterior. Use apenas um dos links para evitar botões duplicados.
+**Português** · Na [página do pacote na Community](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution), clique em **Copy URL**. No AIOStreams, cole o link em **Configurações → Reprodução → Versões → Filtros rápidos**. Se você já vinculou o pacote, a atualização é automática.
 
-Os 11 filtros funcionam sem template ou expressões extras em apps com suporte ao campo `type`, disponível na [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Em versões anteriores, os nove filtros de resolução continuam funcionando.
+**Debrid** e **Usenet** usam o tipo do stream para separar os resultados, mesmo quando os dois vêm do TorBox ou do AIOStreams. Não precisa de template nem de expressões extras. Se você já usava as duas expressões antigas, pode mantê-las no perfil.
 
-**Debrid** identifica `debrid` e **Usenet** identifica `usenet` e `stremio-usenet`, com ou sem cache. Os dois filtros separam os resultados mesmo quando vêm do mesmo serviço, como TorBox ou AIOStreams. Links HTTP e P2P diretos continuam em **Todos** e na resolução detectada. Se o pacote já estiver vinculado, a atualização é automática e pode levar algumas horas. As duas expressões antigas podem permanecer no perfil.
+- **Debrid** inclui `debrid`. **Usenet** inclui `usenet` e `stremio-usenet`. Ambos mostram resultados com e sem cache.
+- Os **nove filtros de resolução** vão de 4K (2160p) a 144p. Links HTTP e P2P diretos continuam em **Todos** e na resolução detectada.
+- Para usar os 11 filtros, o app precisa aceitar o campo `type`, como na [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Em versões sem esse suporte, os nove filtros de resolução continuam funcionando.
 
-**English** · In **Settings → Playback → Versions → Quick filters**, paste the [direct GitHub link](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/filtros-resolucao.json) to get 1.0.2. If the [Community page](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) still shows 1.0.1, its link serves the previous version. Use only one link to avoid duplicate buttons.
+**English** · Click **Copy URL** on the [Community page](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). In AIOStreams, paste the link under **Settings → Playback → Versions → Quick filters**. If you’ve already linked the pack, it updates automatically.
 
-All 11 filters work without a template or extra expressions in apps that support the `type` field, including [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Older apps keep all nine resolution filters.
+**Debrid** and **Usenet** use the stream type to keep results separate, even when both come from TorBox or AIOStreams. No template or extra expressions are required. If you already use the two older expressions, you can leave them in your profile.
 
-**Debrid** matches `debrid`. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results, even when the same service, such as TorBox or AIOStreams, provides both types. Direct HTTP and P2P results remain available under **All** and their detected resolution. Linked packs update automatically and may take a few hours to refresh. The two old expressions can stay in your profile.
+- **Debrid** matches `debrid`. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results.
+- The **nine resolution filters** range from 4K (2160p) to 144p. Direct HTTP and P2P results stay available under **All** and their detected resolution.
+- All 11 filters work in apps that support the `type` field, including [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Apps without that support still get all nine resolution filters.
 
 [Quick filters JSON](filtros-resolucao.json) · [Quick filters changelog](quick-filters/CHANGELOG.md)
 
