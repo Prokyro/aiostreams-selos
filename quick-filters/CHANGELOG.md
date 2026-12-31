@@ -1,5 +1,11 @@
 # Quick Filters by Resolution
 
+## 1.0.2 (2026-12-31)
+
+- **Debrid** and **Usenet** now read the stream's `type` directly. Link the pack without installing a template or adding ranked stream expressions. Existing rules can stay in place.
+- Debrid matches `debrid`. Usenet matches `usenet` and `stremio-usenet`. Both include cached and uncached results, even when the same service provides both types.
+- These two filters require an app with [stream type support](https://github.com/Viren070/AIOStreams/commit/043bb2043abb70f0c6cb17696c87d242a766d82a), included in [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Older apps keep all nine resolution filters in their original order.
+
 ## 1.0.1 (2026-12-16)
 
 - Added **Debrid** and **Usenet** before the nine resolution filters. Debrid matches the AIOStreams `debrid` type. Usenet matches `usenet` and `stremio-usenet`. Both include cached and uncached results.

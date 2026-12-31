@@ -2,16 +2,16 @@
   "quickFilters": [
     {
       "name": "Debrid",
-      "query": "/^Prokyo QF Debrid$/",
+      "query": "/^debrid$/",
       "fields": [
-        "rseMatched"
+        "type"
       ]
     },
     {
       "name": "Usenet",
-      "query": "/^Prokyo QF Usenet$/",
+      "query": "/^(?:usenet|stremio-usenet)$/",
       "fields": [
-        "rseMatched"
+        "type"
       ]
     },
     {

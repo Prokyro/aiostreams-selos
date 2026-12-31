@@ -6,19 +6,15 @@
 
 [Template JSON](templates/Prokyo-AIO-BR.json) · [Listas PT-BR](listas/pt-br/README.md) · [Badge pack JSON](badges.json) · [Template changelog](templates/CHANGELOG.md) · [Badge changelog](CHANGELOG.md)
 
-## Quick Filters by Resolution 1.0.1
+## Quick Filters by Resolution 1.0.2
 
-**English** · **Debrid** matches the AIOStreams `debrid` type. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results. A service such as TorBox or AIOStreams can return both types. Direct P2P and HTTP results remain available under All and their detected resolution.
+**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). Os 11 filtros funcionam sem template ou expressões extras em apps com suporte ao campo `type`, disponível na [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Em versões anteriores, os nove filtros de resolução continuam funcionando.
 
-1. In the AIOStreams app, open **Settings → Playback → Versions → Quick filters** and link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). Already linked? Leave it linked. The app updates the pack automatically and may keep a cached copy for several hours. Version 1.0.1 shows **11 quick filters** in the pack list.
-2. If you applied [Prokyo | AIO](https://community.aiostreams.org/i/55gg3r5f9d/prokyo-aio) 1.2.1 or later, the two rules are already included. Otherwise, in the configurator open **Filters → Stream Expression → Ranked Stream Expressions**. Add the [JSON list](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Synced URLs** if allowed, or add the following two expressions individually with score **0**. Keep your existing rules and add each expression only once.
+**Debrid** identifica `debrid` e **Usenet** identifica `usenet` e `stremio-usenet`, com ou sem cache. Os dois filtros separam os resultados mesmo quando vêm do mesmo serviço, como TorBox ou AIOStreams. Links HTTP e P2P diretos continuam em **Todos** e na resolução detectada. Se o pacote já estiver vinculado, a atualização é automática e pode levar algumas horas. As duas expressões antigas podem permanecer no perfil.
 
-- `/* Prokyo QF Debrid */ type(streams, 'debrid')`
-- `/* Prokyo QF Usenet */ type(streams, 'usenet', 'stremio-usenet')`
+**English** · In **Settings → Playback → Versions → Quick filters**, link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution). All 11 filters work without a template or extra expressions in apps that support the `type` field, including [Nightly 2026.12.31.1802](https://github.com/Viren070/AIOStreams/releases/tag/2026.12.31.1802-nightly). Older apps keep all nine resolution filters.
 
-Save your configuration and fetch fresh versions in the app. The nine resolution filters work independently. Cinema UI hides filters with no matches.
-
-**Português** · Em **Configurações → Reprodução → Versões → Filtros rápidos**, vincule o pacote uma vez. A atualização é automática e pode levar algumas horas. A versão 1.0.1 mostra **11 filtros rápidos** na lista de pacotes. A partir da versão 1.2.1, o **Prokyo | AIO** já inclui as duas regras nos 46 idiomas. Para manter seu perfil atual, adicione apenas as duas expressões acima em **Filters → Stream Expression → Ranked Stream Expressions** com pontuação **0**, ou use a [lista sincronizada](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) se a instância permitir. Salve e pesquise novamente as versões. Os nove filtros de resolução continuam funcionando de forma independente.
+**Debrid** matches `debrid`. **Usenet** matches `usenet` and `stremio-usenet`. Both include cached and uncached results, even when the same service, such as TorBox or AIOStreams, provides both types. Direct HTTP and P2P results remain available under **All** and their detected resolution. Linked packs update automatically and may take a few hours to refresh. The two old expressions can stay in your profile.
 
 [Quick filters JSON](filtros-resolucao.json) · [Quick filters changelog](quick-filters/CHANGELOG.md)
 
