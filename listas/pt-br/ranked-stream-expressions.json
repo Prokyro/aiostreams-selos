@@ -722,13 +722,5 @@
   {
     "expression": "/*Penalidade XviD DivX 1080p*/merge(encode(resolution(streams,'1080p'),'XviD','DivX'),keyword(encode(resolution(streams,'1080p'),'Unknown','MPEG-4'),'filename,folderName','xvid','divx'))",
     "score": -12000
-  },
-  {
-    "expression": "/*Prokyo QF Debrid*/type(streams,'debrid')",
-    "score": 0
-  },
-  {
-    "expression": "/*Prokyo QF Usenet*/type(streams,'usenet','stremio-usenet')",
-    "score": 0
   }
 ]

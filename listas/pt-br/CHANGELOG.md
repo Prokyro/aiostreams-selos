@@ -1,5 +1,10 @@
 # Listas PT-BR do Prokyo | AIO
 
+## 1.2.5 (2027-01-01)
+
+- A lista de classificação passou de 183 para 181 expressões. Removemos apenas as duas regras de peso zero para Debrid e Usenet. A pontuação e a ordem das demais regras continuam iguais.
+- Os 51 padrões e as 6 preferências da versão 1.2.4 continuam válidos. Quem já os usa só precisa atualizar a lista de classificação.
+
 ## 1.2.4 (2026-12-29)
 
 - Os 51 padrões e as 183 expressões de classificação ocupam menos espaço. As 6 preferências e a pontuação de qualidade foram mantidas.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.5 (2027-01-01)
+
+- Removed the two zero-score Debrid and Usenet expressions from all 46 language profiles. Scores and sort order are unchanged.
+- [Quick Filters by Resolution 1.0.2](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) reads the stream type directly. If you still use a local copy of 1.0.1, switch to the linked pack in a compatible app before updating the template.
+- The Brazilian Portuguese profile and its [standalone lists](https://github.com/Prokyro/aiostreams-selos/tree/main/listas/pt-br) now contain 51 ranked patterns, 181 ranked expressions and 6 preferences.
+
 ## 1.2.4 (2026-12-29)
 
 - **Stream layout** is required. Choose **Cinema Text** or **Compact with badges**. The new field starts blank and can remember your choice on later imports.
@@ -23,7 +29,7 @@
 ## 1.2.1 (2026-12-16)
 
 - Added two zero-score ranked expressions for **Debrid** and **Usenet** in all 46 language profiles. Scores, sort order, addons, language preferences and formatter settings are unchanged.
-- Link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) 1.0.1 in the app to see the buttons. Existing profiles can add just the two [stream type expressions](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/quick-filters/stream-types.json) under **Ranked Stream Expressions** without reapplying the template.
+- Link [Quick Filters by Resolution](https://community.aiostreams.org/i/7n95djy2e5/quick-filters-by-resolution) 1.0.1 in the app to see the buttons. Existing profiles can add just the two [stream type expressions](https://raw.githubusercontent.com/Prokyro/aiostreams-selos/6c56de2075ac86847a7a44ba3bea94eda08e9413/quick-filters/stream-types.json) under **Ranked Stream Expressions** without reapplying the template.
 
 ## 1.2.0 (2026-12-12)
 
